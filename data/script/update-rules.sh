@@ -21,7 +21,7 @@ echo "开始下载规则..."
 
 # 定义下载链接数组（规则和白名单分别处理）
 rules=(
-  "https://raw.githubusercontent.com/qq5460168/dangchu/main/black.txt" #5460
+  "https://raw.githubusercontent.com/kirlf802/Who520/main/black.txt" #5460
   "https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt" #大萌主
   "https://raw.githubusercontent.com/afwfv/DD-AD/main/rule/DD-AD.txt"  #DD
   "https://raw.githubusercontent.com/Cats-Team/dns-filter/main/abp.txt" #AdRules DNS Filter
