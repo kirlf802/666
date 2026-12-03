@@ -142,13 +142,6 @@ AdClose规则数量: 17294
 
 [Ad Blocker Test](https://d3ward.github.io/toolz/adblock.html)
 
-<h2 id="d">💬 完善项目</h2>
-
-希望大家可以提交 Issue 或者 Request 来帮助我完善规则 我审核之后会加入到规则，如果规则有误杀我会尽快处理
-
-**提交范围**
-
-- 漏拦截的广告
-- 误杀的网站
 
 ## ⭐ 感谢支持
+[qq5460168](https://github.com/qq5460168/666)
