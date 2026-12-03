@@ -1,7 +1,7 @@
 <div align="center">
 <h1 align="center"><br>一个强力去广告的规则</h1>
   
-  本项目为自用规则
+  本项目复刻自qq5460168/666维护的规则，改善hongguo拦截效果，规则自用
   
   **维护者**: 酷安 [@那个谁520](http://www.coolapk.com/u/23966654)
 
