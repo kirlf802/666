@@ -84,8 +84,7 @@ AdClose规则数量: 17294
 
 </details>
 
-##  反馈: 
-🐧群: [AdGuard home小窝](https://qm.qq.com/q/bRFsKddXq0) 
+
 
 
 <h2 id="b">📚 上游规则数据源</h2>
