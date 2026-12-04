@@ -47,9 +47,9 @@ HEADER_MARKS = ('[Adblock Plus', '[个人合并', '! Title', '# Title', '# AdClo
 # 头部模板（占位符：{version}=北京时间，{count}=规则条数）。
 # 默认对齐你要求恢复的“原版”头部；要改回仓库原样“个人合并 2.0”就替换本常量。
 HEADER_TEMPLATE = (
-    "! Title: 酷安广告规则\n"
-    "! Homepage: https://github.com/qq5460168/AD886\n"
-    "! by: 酷安@那个谁520\n"
+    "! Title: 自用规则\n"
+    "! Homepage: https://github.com/kirlf802/666\n"
+    "! by: kirlf802\n"
     "! Last Updated: {version}（北京时间）\n"
     "! Total count: {count}\n"
 )
