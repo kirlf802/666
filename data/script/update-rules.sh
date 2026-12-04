@@ -22,7 +22,6 @@ echo "开始下载规则..."
 # 定义下载链接数组（规则和白名单分别处理）
 rules=(
   "https://raw.githubusercontent.com/kirlf802/Who520/main/black.txt" #5460
-  "https://raw.githubusercontent.com/kirlf802/Who520/main/dymall-white.txt" #5460
   "https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt" #大萌主
   "https://raw.githubusercontent.com/kirlf802/Who520/main/DD-AD.txt"  #DD
   "https://raw.githubusercontent.com/Cats-Team/dns-filter/main/abp.txt" #AdRules DNS Filter
@@ -42,6 +41,7 @@ rules=(
   "https://raw.githubusercontent.com/qq5460168/Who520/refs/heads/main/Other%20rules/SMhosts.txt" #SMhosts
   "https://raw.githubusercontent.com/Kuroba-Sayuki/FuLing-AdRules/Develop/FuLingRules/FuLingBlockList.txt" #茯苓
   "https://raw.githubusercontent.com/Kuroba-Sayuki/FuLing-AdRules/Develop/FuLingRules/FuLingAllowList.txt" #茯苓白名单
+  "https://raw.githubusercontent.com/kirlf802/Who520/main/dymall-white.txt" #kirlf802
   "" #
 )
 
@@ -66,6 +66,7 @@ rules_names=(
   "SMhosts"
   "茯苓"
   "茯苓白名单"
+  "kirlf802"
   ""
 )
 
@@ -81,6 +82,7 @@ allow=(
   "https://raw.githubusercontent.com/Kuroba-Sayuki/FuLing-AdRules/Develop/FuLingRules/FuLingAllowList.txt" #茯苓
   "https://raw.githubusercontent.com/urkbio/adguardhomefilter/main/whitelist.txt" #酷安cocieto
   "https://raw.githubusercontent.com/afwfv/DD-AD/main/rule/DD-AD.txt"#DD
+  "https://raw.githubusercontent.com/kirlf802/Who520/main/dymall-white.txt" #kirlf802
   ""
 )
 
@@ -96,6 +98,7 @@ allow_names=(
   "茯苓白名单"
   "酷安cocieto"
   "DD"
+  "kirlf802"
   ""
 )
 
