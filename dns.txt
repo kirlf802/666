@@ -2,26 +2,26 @@
 ! Title: 酷安广告规则
 ! Homepage: https://github.com/qq5460168/AD886
 ! by: 酷安@那个谁520
-! Last Updated: 2026-12-04 21:02:38（北京时间）
-! Total count: 17294
+! Last Updated: 2026-12-04 23:29:37（北京时间）
+! Total count: 17291
 
 ! ────────────── 来源汇总 ──────────────
-!      8114 条  补充(Who520)
-!      3005 条  大萌主
+!      8114 条  mphin
+!      2999 条  DD
 !      2190 条  本地补充(data/rules/adblock.txt)
-!       412 条  茯苓
-!      2590 条  5460
-!        83 条  mphin
-!       474 条  秋风规则
-!        55 条  周木木
-!        51 条  晴雅
-!       171 条  DD
-!       147 条  AdRules DNS Filter
-!         2 条  liwenjie119
+!       413 条  茯苓白名单
+!      2588 条  5460
+!        83 条  周木木
+!       477 条  下一个ID见
+!        55 条  liwenjie119
+!        53 条  秋风规则
+!       170 条  AdRules DNS Filter
+!       147 条  测试hosts
+!         2 条  FCM Hosts
 ! ────────────────────────────────────────
 
 ! ==============================================
-! 📋 规则来源：补充(Who520)
+! 📋 规则来源：mphin
 ! 🔗 原始地址：https://raw.githubusercontent.com/qq5460168/Who520/refs/heads/main/Other%20rules/Replenish.txt#补充
 ! 📊 本区规则：8114 条
 ! ==============================================
@@ -8141,9 +8141,9 @@
 ||zzzzz4.52896368.com^
 
 ! ==============================================
-! 📋 规则来源：大萌主
+! 📋 规则来源：DD
 ! 🔗 原始地址：https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
-! 📊 本区规则：3005 条
+! 📊 本区规则：2999 条
 ! ==============================================
 ||000123456789.online^
 ||000123456789.site^
@@ -8343,7 +8343,6 @@
 ||9js6.icu^
 ||9odes.ltd^
 ||9xf9qkz5.com^
-||a.market.xiaomi.com^
 ||a168888.top^
 ||a1bw2cup.top^
 ||a48505.cn^
@@ -8366,7 +8365,6 @@
 ||activity.hnhnmg.com^
 ||ad.wamxb.info^
 ||ad2023.site^
-||adash.man.aliyuncs.com^
 ||adayvquq.cn^
 ||adbeuch.cn^
 ||adbtwyxl96.fun^
@@ -8538,7 +8536,6 @@
 ||bh0874.online^
 ||bhaabom.cn^
 ||bhcnmrn.icu^
-||bhgzwqy.top^
 ||bhjuy10.com^
 ||bhulgot.com^
 ||bieqpf.cn^
@@ -8547,7 +8544,6 @@
 ||bigcood.xyz^
 ||birjkhm.cn^
 ||bis8j.com^
-||biz.weibo.com^
 ||bj1.118pan.com^
 ||bjfsk.xyz^
 ||bkhblj.xyz^
@@ -9067,7 +9063,6 @@
 ||glhdan.site^
 ||glixaing.com^
 ||gloaphoo.net^
-||globalapi.ad.xiaomi.com^
 ||glpca.com^
 ||gmicu.cn^
 ||gndmnrh.cn^
@@ -9352,7 +9347,6 @@
 ||iweiweb.com^
 ||ixbua.xyz^
 ||ixisivomer.com^
-||iyes.youku.com^
 ||iytrn.xyz^
 ||j.zlszw.com^
 ||j6zh4g0.cn^
@@ -13348,9 +13342,9 @@
 ||zzycj.com^
 
 ! ==============================================
-! 📋 规则来源：茯苓
+! 📋 规则来源：茯苓白名单
 ! 🔗 原始地址：https://raw.githubusercontent.com/Kuroba-Sayuki/FuLing-AdRules/Develop/FuLingRules/FuLingBlockList.txt
-! 📊 本区规则：412 条
+! 📊 本区规则：413 条
 ! ==============================================
 ||02539717.com^
 ||08241fb.hpa163.nl^
@@ -13472,6 +13466,7 @@
 ||bdd.058www11w.top^
 ||bela23.pgznt.cn^
 ||bfdvfdvfgregexsa.dgswpfxttpjvz6h9s013.com^
+||bhgzwqy.top^
 ||bidotz.icu^
 ||bl100.tcahto.cn^
 ||black.qimo.ink^
@@ -13768,7 +13763,7 @@
 ! ==============================================
 ! 📋 规则来源：5460
 ! 🔗 原始地址：https://raw.githubusercontent.com/kirlf802/Who520/main/black.txt
-! 📊 本区规则：2590 条
+! 📊 本区规则：2588 条
 ! ==============================================
 ||04101115zzqzzq.metalnews.cn^
 ||0i.metalnews.cn^
@@ -15449,7 +15444,6 @@
 ||p26-be-pack-sign.pglstatp-toutiao.com^
 ||p2cdn.com^
 ||p2peye.com^
-||p3-ad-sign.byteimg.com^
 ||p3-ad.adbkwai.com^
 ||p3-ad.adkwai.com^
 ||p3-ad.adukwai.com^
@@ -15469,7 +15463,6 @@
 ||p6-be-pack-sign.pglstatp-toutiao.com^
 ||p6-ecom-qualification-sign.ecombdimg.com^
 ||p66-ad.adkwai.com^
-||p9-ad-sign.byteimg.com^
 ||p9-be-pack-sign.pglstatp-toutiao.com^
 ||p9-developer-sign.bytemaimg.com^
 ||p9-pack.byteimg.com^
@@ -16362,7 +16355,7 @@
 ||zzztl.com^
 
 ! ==============================================
-! 📋 规则来源：mphin
+! 📋 规则来源：周木木
 ! 🔗 原始地址：https://raw.githubusercontent.com/mphin/AdGuardHomeRules/main/Blacklist.txt
 ! 📊 本区规则：83 条
 ! ==============================================
@@ -16451,9 +16444,9 @@
 ||zouohohnglnzh.xyz^
 
 ! ==============================================
-! 📋 规则来源：秋风规则
+! 📋 规则来源：下一个ID见
 ! 🔗 原始地址：https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! 📊 本区规则：474 条
+! 📊 本区规则：477 条
 ! ==============================================
 ||1500020991.vodplayer.wxamedia.com^
 ||1500022744.vodplayer.wxamedia.com^
@@ -16461,6 +16454,7 @@
 ||1rtb.com^
 ||8le8le.com^
 ||8rn1y79f02-1.algolianet.com^
+||a.market.xiaomi.com^
 ||ad-api.4pyun.com^
 ||ad-cdn.qingting.fm^
 ||ad-files.4pyun.com^
@@ -16582,6 +16576,7 @@
 ||bgg.baidu.com^
 ||bianxian.com^
 ||bid.shanghailingye.cn^
+||biz.weibo.com^
 ||bj-td-menta-01-callback.advlion.com^
 ||bj.ad.track.66mobi.com^
 ||boost-cmp.hismarttv.com^
@@ -16643,6 +16638,7 @@
 ||game.loveota.com^
 ||ggx.cmvideo.cn^
 ||ggx03.miguvideo.com^
+||globalapi.ad.xiaomi.com^
 ||googleadservices-cn.com^
 ||grs.dbankcloud.com^
 ||gslb.hpplay.cn^
@@ -16931,7 +16927,7 @@
 ||zxid-m.mobileservice.cn^
 
 ! ==============================================
-! 📋 规则来源：周木木
+! 📋 规则来源：liwenjie119
 ! 🔗 原始地址：https://gitee.com/zjqz/ad-guard-home-dns/raw/master/black-list
 ! 📊 本区规则：55 条
 ! ==============================================
@@ -16992,14 +16988,15 @@
 ||tat.pandora.xiaomi.com^
 
 ! ==============================================
-! 📋 规则来源：晴雅
+! 📋 规则来源：秋风规则
 ! 🔗 原始地址：https://raw.githubusercontent.com/rssvcn/qy-Ads-Rule/main/black.txt
-! 📊 本区规则：51 条
+! 📊 本区规则：53 条
 ! ==============================================
 ||activity.inads.cn^
 ||ad-monitor.huya.com^
 ||ad.track.66mobi.com^
 ||ad.wx.com^
+||adash.man.aliyuncs.com^
 ||ads-jssdk.vivo.com.cn^
 ||ads.log.kafka.top^
 ||amap-aos-info-nogw.amap.com^
@@ -17017,6 +17014,7 @@
 ||ir-sdk.dun.163.com^
 ||iris.iad.apple.com^
 ||itjcqlp.icu^
+||iyes.youku.com^
 ||lalabaos1026.top^
 ||landing.gdtimg.com^
 ||lemon.gameley.com^
@@ -17049,9 +17047,9 @@
 ||xiaoshuo.km.com^
 
 ! ==============================================
-! 📋 规则来源：DD
-! 🔗 原始地址：https://raw.githubusercontent.com/afwfv/DD-AD/main/rule/DD-AD.txt
-! 📊 本区规则：171 条
+! 📋 规则来源：AdRules DNS Filter
+! 🔗 原始地址：https://raw.githubusercontent.com/kirlf802/Who520/main/DD-AD.txt
+! 📊 本区规则：170 条
 ! ==============================================
 ||ad-api.adn-plus.com.cn^
 ||ad-display.diwodiwo.xyz^
@@ -17132,7 +17130,6 @@
 ||ecombdpage.com^
 ||entry-su1.ubixioe.com^
 ||event.dashisx.com^
-||googleads.g.doubleclick.nes^
 ||hlryzsqo.icu^
 ||iluckysf.net^
 ||img.ayghbngnazh.xyz^
@@ -17226,7 +17223,7 @@
 ||zlsdk.1rtb.net^
 
 ! ==============================================
-! 📋 规则来源：AdRules DNS Filter
+! 📋 规则来源：测试hosts
 ! 🔗 原始地址：https://raw.githubusercontent.com/Cats-Team/dns-filter/main/abp.txt
 ! 📊 本区规则：147 条
 ! ==============================================
@@ -17379,7 +17376,7 @@
 ||ys-log-upload-os.hoyoverse.com^
 
 ! ==============================================
-! 📋 规则来源：liwenjie119
+! 📋 规则来源：FCM Hosts
 ! 🔗 原始地址：https://raw.githubusercontent.com/liwenjie119/adg-rules/master/black.txt
 ! 📊 本区规则：2 条
 ! ==============================================

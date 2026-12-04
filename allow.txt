@@ -1,20 +1,18 @@
 ! Title: 酷安广告规则
 ! Homepage: https://github.com/qq5460168/AD886
 ! by: 酷安@那个谁520
-! Last Updated: 2026-12-04 21:02:38（北京时间）
-! Total count: 4415
+! Last Updated: 2026-12-04 23:29:37（北京时间）
+! Total count: 4418
 ! ==============================================
 ! 📋 规则来源：大萌主
-! 🔗 原始地址：https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
+! 🔗 原始地址：https://raw.githubusercontent.com/kirlf802/Who520/main/dymall-white.txt
 ! ==============================================
-@@||x2.ifengimg.com^
-@@||manwa.me^
-@@||cdn-msp*.18comic*.*^
-@@||cdn-msp*.18comic.*^
-@@||sobot.com^
-@@||wan.douyu.com^
+@@||p3-tt.byteimg.com^
+@@||p3-ad-sign.byteimg.com^
+@@||p9-ad-sign.byteimg.com^
+@@||p26-item.ecombdimg.com^
 ! ==============================================
-! 📋 规则来源：茯苓白名单
+! 📋 规则来源：
 ! 🔗 原始地址：https://raw.githubusercontent.com/Kuroba-Sayuki/FuLing-AdRules/Develop/FuLingRules/FuLingAllowList.txt
 ! ==============================================
 @@||*-cf.xvideos-cdn.com^
@@ -1651,7 +1649,17 @@
 @@||zodgame.xyz^
 ! ==============================================
 ! 📋 规则来源：DD
-! 🔗 原始地址：https://raw.githubusercontent.com/afwfv/DD-AD/main/rule/DD-AD.txt
+! 🔗 原始地址：https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
+! ==============================================
+@@||x2.ifengimg.com^
+@@||manwa.me^
+@@||cdn-msp*.18comic*.*^
+@@||cdn-msp*.18comic.*^
+@@||sobot.com^
+@@||wan.douyu.com^
+! ==============================================
+! 📋 规则来源：AdRules DNS Filter
+! 🔗 原始地址：https://raw.githubusercontent.com/kirlf802/Who520/main/DD-AD.txt
 ! ==============================================
 @@||drive.quark.cn^
 @@||myquark.cn^
@@ -1666,11 +1674,15 @@
 @@||m.jingxi.com^
 @@||gia.jd.com^
 @@||www.bqgyy.com^
+@@||is.snssdk.com^
+@@||ib.snssdk.com^
+@@||log-api.pangolin-sdk-toutiao-b.com^
+@@||log-api.pangolin-sdk-toutiao.com^
+@@||dig.lianjia.com^
 @@||p3-search.byteimg.com^
 @@||p3-flow-imagex-sign.byteimg.com^
 @@||p6-flow-imagex-sign.byteimg.com^
 @@||p9-flow-imagex-sign.byteimg.com^
-@@||mssdk3-normal-lf.zijieapi.com^
 @@||app.toutiao.com^
 @@||lf3-short.ibytedapm.com^
 @@||ttwid.bytedance.com^
@@ -1713,7 +1725,6 @@
 @@||lf*-webcast-cdn-tos.bytegecko.com^
 @@||lf*-webcastcdn-tos.douyinstatic.com^
 @@||ma*-normal-lf.zijieapi.com^
-@@||vcs.zijieapi.com^
 @@||pitaya.bytedance.com^
 @@||abtest3-misc-lf.zijieapi.com^
 @@||p*-piu.byteimg.com^
@@ -1811,13 +1822,8 @@
 @@||mobilist.kuwo.cn^
 @@||ncomment.kuwo.cn^
 @@||vip1.kuwo.cn^
-@@||is.snssdk.com^
-@@||ib.snssdk.com^
-@@||log-api.pangolin-sdk-toutiao-b.com^
-@@||log-api.pangolin-sdk-toutiao.com^
-@@||dig.lianjia.com^
 ! ==============================================
-! 📋 规则来源：白名单(dangchu)
+! 📋 规则来源：补充(Who520)
 ! 🔗 原始地址：https://raw.githubusercontent.com/qq5460168/dangchu/main/white.txt
 ! ==============================================
 @@||v4-tube.adukwai.com^$important
@@ -2650,7 +2656,6 @@
 @@||mcs.zijieapi.com^
 @@||mon.zijieapi.com^
 @@||abtestvm.bytedance.com^
-@@||p3-tt.byteimg.com^
 @@||p9-tt.byteimg.com^
 @@||swimg1.hstdyf.com^
 @@||xhslink.com^
@@ -3191,6 +3196,8 @@
 @@||backupapi.lkong.com^
 @@||m..bilibili.com^
 @@||ime-store-cdn.gtimg.com^
+@@||mssdk3-normal-lf.zijieapi.com^
+@@||vcs.zijieapi.com^
 @@||monsetting.toutiao.com^
 @@||gecko.zijieapi.com^
 @@||adashx.m.taobao.com^

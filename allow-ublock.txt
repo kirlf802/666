@@ -1,8 +1,8 @@
 # 纯域名白名单
 # 来源: ../allow.txt
-# 生成时间: 2026-12-04 21:02:38（北京时间）
-# Total count: 3116
-# 总域名数: 3116
+# 生成时间: 2026-12-04 23:29:37（北京时间）
+# Total count: 3119
+# 总域名数: 3119
 # 项目主页: https://github.com/qq5460168/666
 
 000714.xyz
@@ -1890,12 +1890,14 @@ p16-tiktokcdn-com.akamaized.net
 p2-game.kskwai.com
 p2-lm.adbkwai.com
 p2-lm.adukwai.com
+p26-item.ecombdimg.com
 p26-sign.bdxiguaimg.com
 p26-sign.douyinpic.com
 p26-sign.toutiaoimg.com
 p26.douyinpic.com
 p29.douyinpic.com
 p2p.huya.com
+p3-ad-sign.byteimg.com
 p3-catpcha.byteimg.com
 p3-cpay.byteimg.com
 p3-dcd-sign.byteimg.com
@@ -1944,6 +1946,7 @@ p6-shortvideo-sign.toutiaoimg.com
 p6-sign.douyinpic.com
 p6-webcast-sign.douyinpic.com
 p6.douyinpic.com
+p9-ad-sign.byteimg.com
 p9-arcosite.byteimg.com
 p9-catpcha.byteimg.com
 p9-dcd-sign.byteimg.com

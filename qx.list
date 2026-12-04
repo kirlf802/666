@@ -1,9 +1,9 @@
 # Title: Quantumult X Rules
 # Homepage: https://github.com/qq5460168/AD886
 # by: 酷安@那个谁520
-# Last Updated: 2026-12-04 21:02:38（北京时间）
-# Quantumult X规则数量: 17294
-# Total count: 17294
+# Last Updated: 2026-12-04 23:29:37（北京时间）
+# Quantumult X规则数量: 17291
+# Total count: 17291
 HOST-SUFFIX,-normal-lq.zijieapi.com,REJECT
 HOST-SUFFIX,0.r.msn.com,REJECT
 HOST-SUFFIX,000123456789.online,REJECT
@@ -6846,7 +6846,6 @@ HOST-SUFFIX,good.ta80.com,REJECT
 HOST-SUFFIX,googleadapis.com,REJECT
 HOST-SUFFIX,googleads-cn.com,REJECT
 HOST-SUFFIX,googleads.g.doubleclick-cn.net,REJECT
-HOST-SUFFIX,googleads.g.doubleclick.nes,REJECT
 HOST-SUFFIX,googleads.g.doubleclick.net,REJECT
 HOST-SUFFIX,googleadservices-cn.com,REJECT
 HOST-SUFFIX,googleadsserving.cn,REJECT
@@ -11418,7 +11417,6 @@ HOST-SUFFIX,p2plive-ali.douyucdn.cn,REJECT
 HOST-SUFFIX,p2pmid.baofeng.com,REJECT
 HOST-SUFFIX,p2pupdate.gamedl.qq.com,REJECT
 HOST-SUFFIX,p2pupgrade.gamedl.qq.com,REJECT
-HOST-SUFFIX,p3-ad-sign.byteimg.com,REJECT
 HOST-SUFFIX,p3-ad.adbkwai.com,REJECT
 HOST-SUFFIX,p3-ad.adkwai.com,REJECT
 HOST-SUFFIX,p3-ad.adukwai.com,REJECT
@@ -11452,7 +11450,6 @@ HOST-SUFFIX,p6-ecom-qualification-sign.ecombdimg.com,REJECT
 HOST-SUFFIX,p66-ad.adkwai.com,REJECT
 HOST-SUFFIX,p7uxzbht8h.adobe.io,REJECT
 HOST-SUFFIX,p8u.hinet.net,REJECT
-HOST-SUFFIX,p9-ad-sign.byteimg.com,REJECT
 HOST-SUFFIX,p9-be-pack-sign.pglstatp-toutiao.com,REJECT
 HOST-SUFFIX,p9-developer-sign.bytemaimg.com,REJECT
 HOST-SUFFIX,p9-pack.byteimg.com,REJECT

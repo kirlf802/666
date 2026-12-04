@@ -1,7 +1,7 @@
 # AdClose 专用广告规则
-# 生成时间: 2026-12-04 21:02:38（北京时间）
+# 生成时间: 2026-12-04 23:29:37（北京时间）
 # 格式：domain, <域名>
-# Total count: 17294
+# Total count: 17291
 domain, -normal-lq.zijieapi.com
 domain, 0.r.msn.com
 domain, 000123456789.online
@@ -6844,7 +6844,6 @@ domain, good.ta80.com
 domain, googleadapis.com
 domain, googleads-cn.com
 domain, googleads.g.doubleclick-cn.net
-domain, googleads.g.doubleclick.nes
 domain, googleads.g.doubleclick.net
 domain, googleadservices-cn.com
 domain, googleadsserving.cn
@@ -11416,7 +11415,6 @@ domain, p2plive-ali.douyucdn.cn
 domain, p2pmid.baofeng.com
 domain, p2pupdate.gamedl.qq.com
 domain, p2pupgrade.gamedl.qq.com
-domain, p3-ad-sign.byteimg.com
 domain, p3-ad.adbkwai.com
 domain, p3-ad.adkwai.com
 domain, p3-ad.adukwai.com
@@ -11450,7 +11448,6 @@ domain, p6-ecom-qualification-sign.ecombdimg.com
 domain, p66-ad.adkwai.com
 domain, p7uxzbht8h.adobe.io
 domain, p8u.hinet.net
-domain, p9-ad-sign.byteimg.com
 domain, p9-be-pack-sign.pglstatp-toutiao.com
 domain, p9-developer-sign.bytemaimg.com
 domain, p9-pack.byteimg.com
