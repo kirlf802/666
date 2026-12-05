@@ -2,25 +2,25 @@
 ! Title: 酷安广告规则
 ! Homepage: https://github.com/qq5460168/AD886
 ! by: 酷安@那个谁520
-! Last Updated: 2026-12-05 17:19:36（北京时间）
+! Last Updated: 2026-12-05 17:26:56（北京时间）
 ! Total count: 17186
 
 ! ────────────── 来源汇总 ──────────────
-!      8145 条  补充(Who520)
-!      3005 条  大萌主
+!      8155 条  补充(Who520)
+!      2989 条  大萌主
 !      2190 条  本地补充(data/rules/adblock.txt)
-!       412 条  茯苓
+!       413 条  茯苓
 !      2588 条  5460
-!       237 条  秋风规则
-!        82 条  晴雅
-!       332 条  AdRules DNS Filter
+!       239 条  秋风规则
+!        84 条  晴雅
+!       333 条  AdRules DNS Filter
 !       195 条  DD
 ! ────────────────────────────────────────
 
 ! ==============================================
 ! 📋 规则来源：补充(Who520)
 ! 🔗 原始地址：https://raw.githubusercontent.com/qq5460168/Who520/refs/heads/main/Other%20rules/Replenish.txt#补充
-! 📊 本区规则：8145 条
+! 📊 本区规则：8155 条
 ! ==============================================
 ||-normal-lq.zijieapi.com^
 ||0.r.msn.com^
@@ -1669,6 +1669,7 @@
 ||biz.gexing.com^
 ||biz.live.xunlei.com^
 ||biz.vpon.com^
+||biz.weibo.com^
 ||biz.weibo.com.cn^
 ||biz37.net^
 ||biz5.kankan.com^
@@ -2047,6 +2048,7 @@
 ||chmae.com^
 ||chnhty.com^
 ||chuantu.biz^
+||chushoushijian.cn^
 ||ci.csefaazc.net^
 ||ciajingman.com^
 ||cilidaquan.pw^
@@ -3602,6 +3604,7 @@
 ||haolew.com^
 ||haoshengtoys.com^
 ||haostat.qihoo.com^
+||haoyundm.com^
 ||haoyuntj.com^
 ||hapic1.jhkxwl.com^
 ||hascosafety.com^
@@ -4178,6 +4181,7 @@
 ||jianduankm.com^
 ||jianmei123.com^
 ||jiansuo.dsxdn.com^
+||jianxinshanghai.com^
 ||jiaoben.eastday.com^
 ||jiaoben.ganji.cn^
 ||jiaoben.jucanw.com^
@@ -5424,6 +5428,7 @@
 ||network.business.com^
 ||network.sofeminine.co.uk^
 ||new.ltheanine.cn^
+||new.xiongzhangad.com^
 ||new.yokaunion.com^
 ||new.zhqiu.com^
 ||newapi.com^
@@ -5821,6 +5826,7 @@
 ||pj5189.com^
 ||pj550077.com^
 ||pjbjzf.com^
+||pjogndc8ixoidna.360doc.cn^
 ||pjtymy.cn^
 ||pjyu.golden1.sogou.com^
 ||pk840.com^
@@ -6038,6 +6044,7 @@
 ||qq61.com^
 ||qqhuhu.com^
 ||qqm98.com^
+||qqq123987.site^
 ||qqx.cqqytgpt.com^
 ||qqzu.com^
 ||qsbz2011.com^
@@ -6059,6 +6066,7 @@
 ||quw18.com^
 ||quyaoya.com^
 ||qw2v.changshuohr.net^
+||qweewq2021.online^
 ||qweqwe.mctvhp.cn^
 ||qxjdlf.com^
 ||qxm.pluto.sogou.com^
@@ -7655,6 +7663,7 @@
 ||wwv.onetad.com^
 ||www-777563.com^
 ||www.avple.video^
+||www.govshenzhen.cn^
 ||www2.xinmin.cn^
 ||www6.smartadserver.com^
 ||www8.xitek.com^
@@ -8082,6 +8091,7 @@
 ||zhaoshang8.com^
 ||zhaozecheng.cn^
 ||zheng.cs12d.com^
+||zhengxiaoliu.top^
 ||zhenxinet.com^
 ||zhichi08.com^
 ||zhidian3g.cn^
@@ -8171,7 +8181,7 @@
 ! ==============================================
 ! 📋 规则来源：大萌主
 ! 🔗 原始地址：https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
-! 📊 本区规则：3005 条
+! 📊 本区规则：2989 条
 ! ==============================================
 ||000123456789.online^
 ||000123456789.site^
@@ -8371,7 +8381,6 @@
 ||9js6.icu^
 ||9odes.ltd^
 ||9xf9qkz5.com^
-||a.market.xiaomi.com^
 ||a168888.top^
 ||a1bw2cup.top^
 ||a48505.cn^
@@ -8394,7 +8403,6 @@
 ||activity.hnhnmg.com^
 ||ad.wamxb.info^
 ||ad2023.site^
-||adash.man.aliyuncs.com^
 ||adayvquq.cn^
 ||adbeuch.cn^
 ||adbtwyxl96.fun^
@@ -8566,7 +8574,6 @@
 ||bh0874.online^
 ||bhaabom.cn^
 ||bhcnmrn.icu^
-||bhgzwqy.top^
 ||bhjuy10.com^
 ||bhulgot.com^
 ||bieqpf.cn^
@@ -8575,7 +8582,6 @@
 ||bigcood.xyz^
 ||birjkhm.cn^
 ||bis8j.com^
-||biz.weibo.com^
 ||bj1.118pan.com^
 ||bjfsk.xyz^
 ||bkhblj.xyz^
@@ -8696,7 +8702,6 @@
 ||choupsee.com^
 ||chozarpeases.com^
 ||chumeng.link^
-||chushoushijian.cn^
 ||chuzushijian.cn^
 ||chykohija.pro^
 ||ciadre.fun^
@@ -9095,7 +9100,6 @@
 ||glhdan.site^
 ||glixaing.com^
 ||gloaphoo.net^
-||globalapi.ad.xiaomi.com^
 ||glpca.com^
 ||gmicu.cn^
 ||gndmnrh.cn^
@@ -9170,7 +9174,6 @@
 ||haokuaixiu.site^
 ||haoy1.top^
 ||haoyongdm.com^
-||haoyundm.com^
 ||haoyundmtaotao.com^
 ||hasdser.com^
 ||hasgde.site^
@@ -9380,7 +9383,6 @@
 ||iweiweb.com^
 ||ixbua.xyz^
 ||ixisivomer.com^
-||iyes.youku.com^
 ||iytrn.xyz^
 ||j.zlszw.com^
 ||j6zh4g0.cn^
@@ -9423,7 +9425,6 @@
 ||jhvchv.xyz^
 ||jhzfwl.cn^
 ||jianchajingmk.net^
-||jianxinshanghai.com^
 ||jianyihang.com^
 ||jieshimaya.xyz^
 ||jifyelda.top^
@@ -9455,7 +9456,6 @@
 ||jothvz.xyz^
 ||jpayu6di.icu^
 ||jpqed.xyz^
-||jpush0b.xyz^
 ||jpvrbt.xyz^
 ||jqkcett.icu^
 ||jqtkzuco.xyz^
@@ -9865,7 +9865,6 @@
 ||neiod.xyz^
 ||nektonsrutate.com^
 ||neolit.cn^
-||new.xiongzhangad.com^
 ||newwcrsed.com^
 ||nextacdn.top^
 ||nezqmud.com^
@@ -10028,7 +10027,6 @@
 ||pirubcfy.xyz^
 ||pirxzl.xyz^
 ||pj3f7.xyz^
-||pjogndc8ixoidna.360doc.cn^
 ||pjsbuhl.icu^
 ||pjy55d.com^
 ||pkjl00l.cn^
@@ -10128,7 +10126,6 @@
 ||qpztub.xyz^
 ||qq-hls.xyz^
 ||qqnde.xyz^
-||qqq123987.site^
 ||qqqwww987.site^
 ||qqqwww987.space^
 ||qqzbabc20.com^
@@ -10154,7 +10151,6 @@
 ||qwcwnjk.com^
 ||qwdbsjnql.com^
 ||qweasd.vip^
-||qweewq2021.online^
 ||qwer220.cn^
 ||qwerhao.com^
 ||qwertyuadf.com^
@@ -10764,7 +10760,6 @@
 ||www.govhebie.cn^
 ||www.govjieyang.cn^
 ||www.govlihu.cn^
-||www.govshenzhen.cn^
 ||www.govxian.cn^
 ||www.govxinjing.cn^
 ||www.govyunfu.cn^
@@ -11122,7 +11117,6 @@
 ||zhemaijs.net^
 ||zhengliyqq.com^
 ||zhengshaoze.com^
-||zhengxiaoliu.top^
 ||zhijiangweidu.top^
 ||zhisuyunonline.cn^
 ||zhixin.host^
@@ -13378,7 +13372,7 @@
 ! ==============================================
 ! 📋 规则来源：茯苓
 ! 🔗 原始地址：https://raw.githubusercontent.com/Kuroba-Sayuki/FuLing-AdRules/main/FuLingRules/FuLingBlockList.txt
-! 📊 本区规则：412 条
+! 📊 本区规则：413 条
 ! ==============================================
 ||02539717.com^
 ||08241fb.hpa163.nl^
@@ -13500,6 +13494,7 @@
 ||bdd.058www11w.top^
 ||bela23.pgznt.cn^
 ||bfdvfdvfgregexsa.dgswpfxttpjvz6h9s013.com^
+||bhgzwqy.top^
 ||bidotz.icu^
 ||bl100.tcahto.cn^
 ||black.qimo.ink^
@@ -16390,13 +16385,14 @@
 ! ==============================================
 ! 📋 规则来源：秋风规则
 ! 🔗 原始地址：https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! 📊 本区规则：237 条
+! 📊 本区规则：239 条
 ! ==============================================
 ||1500020991.vodplayer.wxamedia.com^
 ||1500022744.vodplayer.wxamedia.com^
 ||1500026601.vodplayer.wxamedia.com^
 ||1rtb.com^
 ||8rn1y79f02-1.algolianet.com^
+||a.market.xiaomi.com^
 ||ad-api.4pyun.com^
 ||ad-files.4pyun.com^
 ||ad-splash-tracking.hktvmall.com^
@@ -16492,6 +16488,7 @@
 ||g-adnet.hiaiabc.com^
 ||g-staic.ganjingworld.com^
 ||game.loveota.com^
+||globalapi.ad.xiaomi.com^
 ||h5.analytics.126.net^
 ||hanlanad.com^
 ||heads-fa.spotify.com^
@@ -16633,7 +16630,7 @@
 ! ==============================================
 ! 📋 规则来源：晴雅
 ! 🔗 原始地址：https://raw.githubusercontent.com/Kuroba-Sayuki/FuLing-AdRules/main/MergeRules/QingYaMerge.txt
-! 📊 本区规则：82 条
+! 📊 本区规则：84 条
 ! ==============================================
 ||185.172.2.183.in-addr.arpa^
 ||222-76-2-45-yf4b1e07.ksyungslb.com^
@@ -16647,6 +16644,7 @@
 ||ad-rs6-bjmt5409.idcyz.hb1.kwaidc.com^
 ||ad.track.66mobi.com^
 ||ad.wx.com^
+||adash.man.aliyuncs.com^
 ||adcaffe-bard.atcloudbox.com^
 ||ads-jssdk.vivo.com.cn^
 ||ads.log.kafka.top^
@@ -16676,6 +16674,7 @@
 ||iris.iad.apple.com^
 ||itjcqlp.icu^
 ||iwanad.baidu.com^
+||iyes.youku.com^
 ||lalabaos1026.top^
 ||landing.gdtimg.com^
 ||luggagetumbledapple.com^
@@ -16721,7 +16720,7 @@
 ! ==============================================
 ! 📋 规则来源：AdRules DNS Filter
 ! 🔗 原始地址：https://raw.githubusercontent.com/Cats-Team/dns-filter/main/abp.txt
-! 📊 本区规则：332 条
+! 📊 本区规则：333 条
 ! ==============================================
 ||8le8le.com^
 ||ad-cdn.qingting.fm^
@@ -16887,6 +16886,7 @@
 ||jiguang.cn^
 ||jomodns.cn^
 ||jpush.io^
+||jpush0b.xyz^
 ||jpushjd.m.jd.com^
 ||jpushoa.com^
 ||js-ad.a.yximgs.com^
