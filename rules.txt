@@ -1,11 +1,11 @@
 ! Title: 自用规则
 ! Homepage: https://github.com/kirlf802/666
 ! by: kirlf802
-! Last Updated: 2026-12-05 17:26:56（北京时间）
+! Last Updated: 2026-12-05 22:25:12（北京时间）
 ! Total count: 28124
 ! ==============================================
 ! 📋 规则来源：5460
-! 🔗 原始地址：https://raw.githubusercontent.com/kirlf802/Who520/main/black.txt
+! 🔗 原始地址：https://raw.githubusercontent.com/kirlf802/ADRules/main/black.txt
 ! ==============================================
 ||ad.jia.360.cn^
 ||ad.life.360.cn^
@@ -5151,7 +5151,7 @@
 ||adxvip.com^
 ! ==============================================
 ! 📋 规则来源：DD
-! 🔗 原始地址：https://raw.githubusercontent.com/kirlf802/Who520/main/DD-AD-black.txt
+! 🔗 原始地址：https://raw.githubusercontent.com/kirlf802/ADRules/main/DD-AD-black.txt
 ! ==============================================
 ||api.yunxish.com^
 ||sdk-ab-config.yunxish.com^

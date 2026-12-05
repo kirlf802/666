@@ -1,8 +1,8 @@
 ! Title: 自用规则
 ! Homepage: https://github.com/kirlf802/666
 ! by: kirlf802
-! Last Updated: 2026-12-05 17:26:56（北京时间）
-! Total count: 4418
+! Last Updated: 2026-12-05 22:25:12（北京时间）
+! Total count: 4415
 ! ==============================================
 ! 📋 规则来源：大萌主
 ! 🔗 原始地址：https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
@@ -14,8 +14,8 @@
 @@||sobot.com^
 @@||wan.douyu.com^
 ! ==============================================
-! 📋 规则来源：dangchu白名单
-! 🔗 原始地址：https://raw.githubusercontent.com/qq5460168/dangchu/main/white.txt
+! 📋 规则来源：kirlf802白名单
+! 🔗 原始地址：https://raw.githubusercontent.com/kirlf802/ADRules/main/white2.txt
 ! ==============================================
 @@||v4-tube.adukwai.com^$important
 @@||v2-tube.adukwai.com^$important
@@ -228,7 +228,6 @@
 @@||mpush-api.aliyun.com^
 @@||st.todesk.com^
 @@||dm.toutiao.com^
-@@||dig.bdurl.net^
 @@||ws.ribaoapi.com^
 @@||mobile.appchina.com^
 @@||api.twitter.com^
@@ -2049,6 +2048,7 @@
 @@||knicks.jd.com^
 @@||second-floor-pro.pf.jd.com^
 @@||capi.jingjianx.vip^
+@@||dig.bdurl.net^
 @@||id-card.yun.cn^
 @@||*-api.uc.cn^
 @@||clouddrive-activity.uc.cn^
@@ -2184,13 +2184,6 @@
 @@||mrn.meituan.net^
 @@||mcc.inf.miui.com^
 @@||static.fengkongcloud.com^
-! ==============================================
-! 📋 规则来源：kirlf802
-! 🔗 原始地址：https://raw.githubusercontent.com/kirlf802/Who520/main/dymall-white.txt
-! ==============================================
-@@||p3-ad-sign.byteimg.com^
-@@||p9-ad-sign.byteimg.com^
-@@||p26-item.ecombdimg.com^
 ! ==============================================
 ! 📋 规则来源：浅笑
 ! 🔗 原始地址：https://raw.githubusercontent.com/user001235/112/main/white.txt
@@ -4460,7 +4453,7 @@
 @@||ahrefs.com^$important
 ! ==============================================
 ! 📋 规则来源：DD
-! 🔗 原始地址：https://raw.githubusercontent.com/kirlf802/Who520/main/DD-AD-white.txt#DD
+! 🔗 原始地址：https://raw.githubusercontent.com/kirlf802/ADRules/main/DD-AD-white.txt#DD
 ! ==============================================
 @@||sdk.open.talk.gepush.com^
 @@||api.coolapk.com^
