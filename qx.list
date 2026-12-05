@@ -1,9 +1,9 @@
 # Title: Quantumult X Rules
 # Homepage: https://github.com/qq5460168/AD886
 # by: 酷安@那个谁520
-# Last Updated: 2026-12-05 16:36:36（北京时间）
-# Quantumult X规则数量: 17291
-# Total count: 17291
+# Last Updated: 2026-12-05 17:13:46（北京时间）
+# Quantumult X规则数量: 17186
+# Total count: 17186
 HOST-SUFFIX,-normal-lq.zijieapi.com,REJECT
 HOST-SUFFIX,0.r.msn.com,REJECT
 HOST-SUFFIX,000123456789.online,REJECT
@@ -171,7 +171,6 @@ HOST-SUFFIX,126ccb.xyz,REJECT
 HOST-SUFFIX,13023.url.7wkw.com,REJECT
 HOST-SUFFIX,131r3lknzg.com,REJECT
 HOST-SUFFIX,1372.w13726954.com,REJECT
-HOST-SUFFIX,1377a.xyz,REJECT
 HOST-SUFFIX,1378a.xyz,REJECT
 HOST-SUFFIX,1379a.xyz,REJECT
 HOST-SUFFIX,138138138.top,REJECT
@@ -205,10 +204,9 @@ HOST-SUFFIX,17un.co,REJECT
 HOST-SUFFIX,17un.com,REJECT
 HOST-SUFFIX,17zhaole.com,REJECT
 HOST-SUFFIX,180rgwee.com,REJECT
-HOST-SUFFIX,180zhengkkl.com,REJECT
 HOST-SUFFIX,1813dc.wifwroi.com,REJECT
 HOST-SUFFIX,1814.dkhwyzv.com,REJECT
-HOST-SUFFIX,18479.pw,REJECT
+HOST-SUFFIX,185.172.2.183.in-addr.arpa,REJECT
 HOST-SUFFIX,186078.com,REJECT
 HOST-SUFFIX,187388.com,REJECT
 HOST-SUFFIX,188555.com,REJECT
@@ -228,7 +226,6 @@ HOST-SUFFIX,1e2hyl3b.wq42211.com,REJECT
 HOST-SUFFIX,1fr1.t325omy.vip,REJECT
 HOST-SUFFIX,1g.ggwww087.top,REJECT
 HOST-SUFFIX,1hkv85.gdxlks.cn,REJECT
-HOST-SUFFIX,1hzopx6nz7.adobe.io,REJECT
 HOST-SUFFIX,1i580.com,REJECT
 HOST-SUFFIX,1iuybpo.com,REJECT
 HOST-SUFFIX,1jc5t.xyz,REJECT
@@ -298,6 +295,7 @@ HOST-SUFFIX,21uywiew.com,REJECT
 HOST-SUFFIX,22.qingsongbar.com,REJECT
 HOST-SUFFIX,2217.zox3ue.com,REJECT
 HOST-SUFFIX,2217ccs.cdocker402.com,REJECT
+HOST-SUFFIX,222-76-2-45-yf4b1e07.ksyungslb.com,REJECT
 HOST-SUFFIX,22222jsc.com,REJECT
 HOST-SUFFIX,222627.com,REJECT
 HOST-SUFFIX,2235c106d6484fb30gcc.fokm37.cn,REJECT
@@ -330,7 +328,6 @@ HOST-SUFFIX,256ppp.com,REJECT
 HOST-SUFFIX,26.26678381.vip,REJECT
 HOST-SUFFIX,2634273f48e9.com,REJECT
 HOST-SUFFIX,268mob.cn,REJECT
-HOST-SUFFIX,26v8aqv56.cc,REJECT
 HOST-SUFFIX,27.27166780.vip,REJECT
 HOST-SUFFIX,272829.cc,REJECT
 HOST-SUFFIX,272xb.com,REJECT
@@ -345,8 +342,6 @@ HOST-SUFFIX,2cnt.net,REJECT
 HOST-SUFFIX,2cursjb.com,REJECT
 HOST-SUFFIX,2dctkld.com,REJECT
 HOST-SUFFIX,2e7zgbpky6h.chinese.freecodecamp.org,REJECT
-HOST-SUFFIX,2ftem87osk.adobe.io,REJECT
-HOST-SUFFIX,2fzn4.xyz,REJECT
 HOST-SUFFIX,2g9x9uf.cn,REJECT
 HOST-SUFFIX,2jse6.icu,REJECT
 HOST-SUFFIX,2lb.cc,REJECT
@@ -491,7 +486,6 @@ HOST-SUFFIX,4etsr.xyz,REJECT
 HOST-SUFFIX,4ggww.com,REJECT
 HOST-SUFFIX,4h9cqt4acsaw-1318638261.cos.ap-chengdu.myqcloud.com,REJECT
 HOST-SUFFIX,4kfv18.cn,REJECT
-HOST-SUFFIX,4l7e.top,REJECT
 HOST-SUFFIX,4paradigm.com,REJECT
 HOST-SUFFIX,4pn.cn,REJECT
 HOST-SUFFIX,4po6iqp9.cn,REJECT
@@ -560,11 +554,9 @@ HOST-SUFFIX,549htbet.com,REJECT
 HOST-SUFFIX,54askjdklm.xyz,REJECT
 HOST-SUFFIX,54dbg.xyz,REJECT
 HOST-SUFFIX,55.la,REJECT
-HOST-SUFFIX,55001.fyi,REJECT
 HOST-SUFFIX,552aaa.us,REJECT
 HOST-SUFFIX,55555555555.xyz,REJECT
 HOST-SUFFIX,555p555p.com,REJECT
-HOST-SUFFIX,5598tp.com,REJECT
 HOST-SUFFIX,559gp.com,REJECT
 HOST-SUFFIX,55lu.com,REJECT
 HOST-SUFFIX,55zzz.cn,REJECT
@@ -592,6 +584,7 @@ HOST-SUFFIX,59gt.cn,REJECT
 HOST-SUFFIX,5dg.me,REJECT
 HOST-SUFFIX,5dian.org,REJECT
 HOST-SUFFIX,5egk.com,REJECT
+HOST-SUFFIX,5eucpusr8lbadd6e66vmuv1sok57bf04dcdpidko5hpg5od8erhfuuoo.saxysec.com,REJECT
 HOST-SUFFIX,5gg17gm.com,REJECT
 HOST-SUFFIX,5ggj5cp.com,REJECT
 HOST-SUFFIX,5h3s.live,REJECT
@@ -656,7 +649,6 @@ HOST-SUFFIX,6a4cc.luvbq.com,REJECT
 HOST-SUFFIX,6a4cc.luvbr.com,REJECT
 HOST-SUFFIX,6a4cc.luytr.com,REJECT
 HOST-SUFFIX,6boou.voluumtrk.com,REJECT
-HOST-SUFFIX,6c8d.top,REJECT
 HOST-SUFFIX,6cyfvvs.com,REJECT
 HOST-SUFFIX,6d63d3.com,REJECT
 HOST-SUFFIX,6dad.com,REJECT
@@ -694,13 +686,10 @@ HOST-SUFFIX,71360.com,REJECT
 HOST-SUFFIX,716703.com,REJECT
 HOST-SUFFIX,71sem.com,REJECT
 HOST-SUFFIX,73.sinawap.com,REJECT
-HOST-SUFFIX,737s.pw,REJECT
 HOST-SUFFIX,743m1.11a12.com,REJECT
 HOST-SUFFIX,749558.com,REJECT
 HOST-SUFFIX,749808.com,REJECT
 HOST-SUFFIX,7540.com,REJECT
-HOST-SUFFIX,7566dh1.com,REJECT
-HOST-SUFFIX,7566dh9.com,REJECT
 HOST-SUFFIX,758758.xyz,REJECT
 HOST-SUFFIX,75to.com,REJECT
 HOST-SUFFIX,76258888.com,REJECT
@@ -726,7 +715,6 @@ HOST-SUFFIX,77u.com,REJECT
 HOST-SUFFIX,77xtv.com,REJECT
 HOST-SUFFIX,77zz7.com,REJECT
 HOST-SUFFIX,785008.com,REJECT
-HOST-SUFFIX,7859tz10.com,REJECT
 HOST-SUFFIX,789.kakamobi.cn,REJECT
 HOST-SUFFIX,7891655.cn,REJECT
 HOST-SUFFIX,789free.fun,REJECT
@@ -753,7 +741,6 @@ HOST-SUFFIX,7mad.7m.cn,REJECT
 HOST-SUFFIX,7pk.com,REJECT
 HOST-SUFFIX,7qo2met.com,REJECT
 HOST-SUFFIX,7r227ut.cn,REJECT
-HOST-SUFFIX,7sj9n87sls.adobe.io,REJECT
 HOST-SUFFIX,7uj0iv.com,REJECT
 HOST-SUFFIX,7vwsf4.com,REJECT
 HOST-SUFFIX,7w5rs.cn,REJECT
@@ -761,7 +748,6 @@ HOST-SUFFIX,7wen.cn,REJECT
 HOST-SUFFIX,7xixi.site,REJECT
 HOST-SUFFIX,7xz3.com,REJECT
 HOST-SUFFIX,7z66.com,REJECT
-HOST-SUFFIX,7zz3maneujdf.me,REJECT
 HOST-SUFFIX,8.jrj.com,REJECT
 HOST-SUFFIX,801.tianyaui.com,REJECT
 HOST-SUFFIX,803.8033768.cc,REJECT
@@ -782,7 +768,6 @@ HOST-SUFFIX,830sp.com,REJECT
 HOST-SUFFIX,831kaiyun.net,REJECT
 HOST-SUFFIX,8368661.com,REJECT
 HOST-SUFFIX,846.move7.com,REJECT
-HOST-SUFFIX,84893573.com,REJECT
 HOST-SUFFIX,849558.com,REJECT
 HOST-SUFFIX,84zm8.xyz,REJECT
 HOST-SUFFIX,85058s.com,REJECT
@@ -794,12 +779,7 @@ HOST-SUFFIX,859377.com,REJECT
 HOST-SUFFIX,85tgw.com,REJECT
 HOST-SUFFIX,86.cc,REJECT
 HOST-SUFFIX,860010.com,REJECT
-HOST-SUFFIX,86649334.com,REJECT
 HOST-SUFFIX,86kx.com,REJECT
-HOST-SUFFIX,87012670.com,REJECT
-HOST-SUFFIX,87318.xyz,REJECT
-HOST-SUFFIX,87336.xyz,REJECT
-HOST-SUFFIX,87367.xyz,REJECT
 HOST-SUFFIX,878090.com,REJECT
 HOST-SUFFIX,87asa.com,REJECT
 HOST-SUFFIX,87d.xv5b.com,REJECT
@@ -848,6 +828,7 @@ HOST-SUFFIX,8pjqjxmr.com,REJECT
 HOST-SUFFIX,8rn1y79f02-1.algolianet.com,REJECT
 HOST-SUFFIX,8suis.top,REJECT
 HOST-SUFFIX,90053999.com,REJECT
+HOST-SUFFIX,90fcw.cn,REJECT
 HOST-SUFFIX,90nw.com,REJECT
 HOST-SUFFIX,91.91c379.top,REJECT
 HOST-SUFFIX,91.yelang8.cc,REJECT
@@ -860,8 +841,6 @@ HOST-SUFFIX,91adv.com,REJECT
 HOST-SUFFIX,91chaodijia.com,REJECT
 HOST-SUFFIX,91hui.com,REJECT
 HOST-SUFFIX,91p20.space,REJECT
-HOST-SUFFIX,91pions.com,REJECT
-HOST-SUFFIX,91polkmj.com,REJECT
 HOST-SUFFIX,91veg.com,REJECT
 HOST-SUFFIX,91xry.com,REJECT
 HOST-SUFFIX,91xzba.com,REJECT
@@ -879,7 +858,6 @@ HOST-SUFFIX,9565365.com,REJECT
 HOST-SUFFIX,9566180.com,REJECT
 HOST-SUFFIX,96ff3c9.q3ob1o82.top,REJECT
 HOST-SUFFIX,96mob.com,REJECT
-HOST-SUFFIX,9831tc.com,REJECT
 HOST-SUFFIX,986qka.cn,REJECT
 HOST-SUFFIX,98765.pw,REJECT
 HOST-SUFFIX,98765432100.online,REJECT
@@ -901,7 +879,6 @@ HOST-SUFFIX,99ddd.com,REJECT
 HOST-SUFFIX,99lolo.com,REJECT
 HOST-SUFFIX,9a6cds03.com,REJECT
 HOST-SUFFIX,9ads.net,REJECT
-HOST-SUFFIX,9b3247.com,REJECT
 HOST-SUFFIX,9cc9ckp.com,REJECT
 HOST-SUFFIX,9dg6a.xyz,REJECT
 HOST-SUFFIX,9dtiny.cn,REJECT
@@ -915,7 +892,6 @@ HOST-SUFFIX,9kff.com,REJECT
 HOST-SUFFIX,9miwo.com,REJECT
 HOST-SUFFIX,9odes.ltd,REJECT
 HOST-SUFFIX,9pkw.com,REJECT
-HOST-SUFFIX,9pyfqzkqqwiy.me,REJECT
 HOST-SUFFIX,9s6q.cn,REJECT
 HOST-SUFFIX,9tn.cc,REJECT
 HOST-SUFFIX,9wushuo.com,REJECT
@@ -1081,6 +1057,7 @@ HOST-SUFFIX,aaacompany.net,REJECT
 HOST-SUFFIX,aabeautiful.cn,REJECT
 HOST-SUFFIX,aac.kegood.com,REJECT
 HOST-SUFFIX,aads.shuzilm.cn,REJECT
+HOST-SUFFIX,aadservice.sigmob.cn,REJECT
 HOST-SUFFIX,aaenv48847h.com,REJECT
 HOST-SUFFIX,aafanke.cc,REJECT
 HOST-SUFFIX,aaid.umeng.com,REJECT
@@ -1223,6 +1200,9 @@ HOST-SUFFIX,ad-plus.cn,REJECT
 HOST-SUFFIX,ad-r-t.soulapp-inc.cn,REJECT
 HOST-SUFFIX,ad-r.soulapp.cn,REJECT
 HOST-SUFFIX,ad-reward.soulapp.cn,REJECT
+HOST-SUFFIX,ad-rs6-bjmt-platform34.idcyz.hb1.kwaidc.com,REJECT
+HOST-SUFFIX,ad-rs6-bjmt5406.idcyz.hb1.kwaidc.com,REJECT
+HOST-SUFFIX,ad-rs6-bjmt5409.idcyz.hb1.kwaidc.com,REJECT
 HOST-SUFFIX,ad-scope.com,REJECT
 HOST-SUFFIX,ad-scope.com.cn,REJECT
 HOST-SUFFIX,ad-sdk-config.youdao.com,REJECT
@@ -1537,6 +1517,7 @@ HOST-SUFFIX,adbuyer3.lycos.com,REJECT
 HOST-SUFFIX,adbxb.com,REJECT
 HOST-SUFFIX,adc.hpplay.cn,REJECT
 HOST-SUFFIX,adc3-launch.adcolony.com,REJECT
+HOST-SUFFIX,adcaffe-bard.atcloudbox.com,REJECT
 HOST-SUFFIX,adcanvas.com,REJECT
 HOST-SUFFIX,adcast.deviantart.com,REJECT
 HOST-SUFFIX,adcast.fblife.com,REJECT
@@ -2148,9 +2129,7 @@ HOST-SUFFIX,ae.iads.unity3d.com,REJECT
 HOST-SUFFIX,aec.shjk123.net,REJECT
 HOST-SUFFIX,aecpm.alicdn.com,REJECT
 HOST-SUFFIX,aedns.weixin.qq.com,REJECT
-HOST-SUFFIX,aefdcxoi.com,REJECT
 HOST-SUFFIX,aefmbeq.cn,REJECT
-HOST-SUFFIX,aekjg-cdn.77t-tusu.com,REJECT
 HOST-SUFFIX,aeletheacd.com,REJECT
 HOST-SUFFIX,aem.dentsuchina.cn,REJECT
 HOST-SUFFIX,aercxy.com,REJECT
@@ -2297,7 +2276,6 @@ HOST-SUFFIX,akxsrsdbursfpx.bid,REJECT
 HOST-SUFFIX,al.autohome.com.cn,REJECT
 HOST-SUFFIX,aldkfsd.cn,REJECT
 HOST-SUFFIX,alemu4s.com,REJECT
-HOST-SUFFIX,alert.kuyun.com,REJECT
 HOST-SUFFIX,alertserver.ushaqi.com,REJECT
 HOST-SUFFIX,alexametrics.com,REJECT
 HOST-SUFFIX,alexanbelen.com,REJECT
@@ -2483,6 +2461,7 @@ HOST-SUFFIX,api-ad.kajicam.com,REJECT
 HOST-SUFFIX,api-adservices.apple.com,REJECT
 HOST-SUFFIX,api-adx.52qumao.com,REJECT
 HOST-SUFFIX,api-cfg.52qumao.com,REJECT
+HOST-SUFFIX,api-cfg.wtzw.com,REJECT
 HOST-SUFFIX,api-cloudfalcon.hismarttv.com,REJECT
 HOST-SUFFIX,api-cn.open.heytapmobi.com,REJECT
 HOST-SUFFIX,api-dc-prod-008.cyou,REJECT
@@ -2576,7 +2555,6 @@ HOST-SUFFIX,api.growingio.com,REJECT
 HOST-SUFFIX,api.higame.hismarttv.com,REJECT
 HOST-SUFFIX,api.hismarttv.com,REJECT
 HOST-SUFFIX,api.honeybadger.io,REJECT
-HOST-SUFFIX,api.hpplay.com.cn,REJECT
 HOST-SUFFIX,api.htp.hubcloud.com.cn,REJECT
 HOST-SUFFIX,api.hzsanjiaomao.com,REJECT
 HOST-SUFFIX,api.iapps.ifeng.com,REJECT
@@ -3065,7 +3043,6 @@ HOST-SUFFIX,b4g7k9d2.com,REJECT
 HOST-SUFFIX,b4xuj.zzhhts.com,REJECT
 HOST-SUFFIX,b59.xyz,REJECT
 HOST-SUFFIX,b5gvpk5.com,REJECT
-HOST-SUFFIX,b5kbg2ggog.adobe.io,REJECT
 HOST-SUFFIX,b5v0m3q8.com,REJECT
 HOST-SUFFIX,b5zzr.cc,REJECT
 HOST-SUFFIX,b7h.top,REJECT
@@ -3191,7 +3168,6 @@ HOST-SUFFIX,bbsimages.zkxf119.com,REJECT
 HOST-SUFFIX,bc-ad-vod.zdmimg.com,REJECT
 HOST-SUFFIX,bc.geocities.yahoo.co.jp,REJECT
 HOST-SUFFIX,bc.qunar.com,REJECT
-HOST-SUFFIX,bc2n2q6kt.cc,REJECT
 HOST-SUFFIX,bcbo.cc,REJECT
 HOST-SUFFIX,bccyyc.com,REJECT
 HOST-SUFFIX,bcejk.xyz,REJECT
@@ -3377,7 +3353,6 @@ HOST-SUFFIX,biexsite.net,REJECT
 HOST-SUFFIX,bifyeldv.top,REJECT
 HOST-SUFFIX,bigbos.top,REJECT
 HOST-SUFFIX,bigboy.eurogamer.net,REJECT
-HOST-SUFFIX,bigcloud.cyou,REJECT
 HOST-SUFFIX,bigcood.xyz,REJECT
 HOST-SUFFIX,bigdata.ssp.samsung.com,REJECT
 HOST-SUFFIX,bigdatacloud.net,REJECT
@@ -3424,7 +3399,6 @@ HOST-SUFFIX,bjfsk.xyz,REJECT
 HOST-SUFFIX,bjm.1vkx.cn,REJECT
 HOST-SUFFIX,bjs.9669.cn,REJECT
 HOST-SUFFIX,bjzysd.net,REJECT
-HOST-SUFFIX,bk23de3dgd.cc,REJECT
 HOST-SUFFIX,bkappad.189.cn,REJECT
 HOST-SUFFIX,bkcommdata.v.qq.com,REJECT
 HOST-SUFFIX,bkdg.net,REJECT
@@ -3677,6 +3651,7 @@ HOST-SUFFIX,c.guangtui1999.com,REJECT
 HOST-SUFFIX,c.gzsanxiaomingshi.cn,REJECT
 HOST-SUFFIX,c.idasui.cn,REJECT
 HOST-SUFFIX,c.iogous.com,REJECT
+HOST-SUFFIX,c.isdspeed.qq.com,REJECT
 HOST-SUFFIX,c.k429fma.com,REJECT
 HOST-SUFFIX,c.kbf365.cn,REJECT
 HOST-SUFFIX,c.kl6636.net,REJECT
@@ -3719,7 +3694,6 @@ HOST-SUFFIX,c.sy123888.com,REJECT
 HOST-SUFFIX,c.t98u8f.com,REJECT
 HOST-SUFFIX,c.tctyb.cn,REJECT
 HOST-SUFFIX,c.tobidad.cn,REJECT
-HOST-SUFFIX,c.tpgjb.top,REJECT
 HOST-SUFFIX,c.uaa.iqiyi.com,REJECT
 HOST-SUFFIX,c.v4dwkcv.com,REJECT
 HOST-SUFFIX,c.vip97.net,REJECT
@@ -3793,8 +3767,6 @@ HOST-SUFFIX,cad.chosun.com,REJECT
 HOST-SUFFIX,cad.youku.com,REJECT
 HOST-SUFFIX,cadvv.heraldm.com,REJECT
 HOST-SUFFIX,cadvv.koreaherald.com,REJECT
-HOST-SUFFIX,cai-identity.adobe.io,REJECT
-HOST-SUFFIX,cai-splunk-proxy.adobe.io,REJECT
 HOST-SUFFIX,caider.fun,REJECT
 HOST-SUFFIX,caimei.me,REJECT
 HOST-SUFFIX,caimlkh.com,REJECT
@@ -3861,10 +3833,10 @@ HOST-SUFFIX,cbgyhe.cn,REJECT
 HOST-SUFFIX,cbh365.club,REJECT
 HOST-SUFFIX,cbhdmir.cn,REJECT
 HOST-SUFFIX,cbjs.baidu.com,REJECT
+HOST-SUFFIX,cbjslog.baidu.com,REJECT
 HOST-SUFFIX,cbs.wondershare.com,REJECT
 HOST-SUFFIX,cc-316.cc,REJECT
 HOST-SUFFIX,cc-api-data.adobe.io,REJECT
-HOST-SUFFIX,cc-cdn.adobe.com,REJECT
 HOST-SUFFIX,cc.0133hao.net,REJECT
 HOST-SUFFIX,cc.1515788.net,REJECT
 HOST-SUFFIX,cc.365yigou.cn,REJECT
@@ -3886,7 +3858,6 @@ HOST-SUFFIX,ccc.x.jd.com,REJECT
 HOST-SUFFIX,ccclub.cmbchina.com,REJECT
 HOST-SUFFIX,cccrir.com,REJECT
 HOST-SUFFIX,cchvc.net,REJECT
-HOST-SUFFIX,cclibraries-defaults-cdn.adobe.com,REJECT
 HOST-SUFFIX,ccmsupport-sz.tenpay.com,REJECT
 HOST-SUFFIX,ccnim.xyz,REJECT
 HOST-SUFFIX,ccportal.iad.apple.com,REJECT
@@ -3895,7 +3866,6 @@ HOST-SUFFIX,ccs.cdocker401.com,REJECT
 HOST-SUFFIX,ccs.umeng.com,REJECT
 HOST-SUFFIX,cctv.adsunion.com,REJECT
 HOST-SUFFIX,cctyly.com,REJECT
-HOST-SUFFIX,cctypekit.adobe.io,REJECT
 HOST-SUFFIX,cd.bendibao.com,REJECT
 HOST-SUFFIX,cd.connatix.com,REJECT
 HOST-SUFFIX,cdcqee.com,REJECT
@@ -4188,7 +4158,6 @@ HOST-SUFFIX,cix0wk.com,REJECT
 HOST-SUFFIX,ciyitan.com,REJECT
 HOST-SUFFIX,cj.qidian.com,REJECT
 HOST-SUFFIX,cjgdch.com,REJECT
-HOST-SUFFIX,cjhd.mediav.com,REJECT
 HOST-SUFFIX,cjhq.baidu.com,REJECT
 HOST-SUFFIX,cjjd14.com,REJECT
 HOST-SUFFIX,cjmakeding.com,REJECT
@@ -4285,6 +4254,7 @@ HOST-SUFFIX,club.bilibili.com,REJECT
 HOST-SUFFIX,clue.oceanengine.com,REJECT
 HOST-SUFFIX,clugqa.com,REJECT
 HOST-SUFFIX,clw99.mobi,REJECT
+HOST-SUFFIX,cm-10-28.getui.com,REJECT
 HOST-SUFFIX,cm.ad.gifshow.com,REJECT
 HOST-SUFFIX,cm.adgrx.com,REJECT
 HOST-SUFFIX,cm.ads.oppomobile.com,REJECT
@@ -4337,6 +4307,7 @@ HOST-SUFFIX,cn.api.push.le.com,REJECT
 HOST-SUFFIX,cn.gdt.qq.com,REJECT
 HOST-SUFFIX,cn.pub.vpon.com,REJECT
 HOST-SUFFIX,cn.tatami-solutions.com,REJECT
+HOST-SUFFIX,cn.xiaochuankeji.tieba,REJECT
 HOST-SUFFIX,cnalzlf.top,REJECT
 HOST-SUFFIX,cnbole.net,REJECT
 HOST-SUFFIX,cncnails.net,REJECT
@@ -4548,6 +4519,7 @@ HOST-SUFFIX,cpro.9xu.com,REJECT
 HOST-SUFFIX,cpro.baidu.cn,REJECT
 HOST-SUFFIX,cpro.baidu.com,REJECT
 HOST-SUFFIX,cpro.baidustatic.com,REJECT
+HOST-SUFFIX,cpro.baidustatic.com.a.bdydns.com,REJECT
 HOST-SUFFIX,cpro.fangtoo.com,REJECT
 HOST-SUFFIX,cpro.zhidao.baidu.com,REJECT
 HOST-SUFFIX,cpro.zol.com.cn,REJECT
@@ -4618,7 +4590,6 @@ HOST-SUFFIX,cross-ad-api.afunapp.com,REJECT
 HOST-SUFFIX,crosschannel.com,REJECT
 HOST-SUFFIX,crossoverchina.com,REJECT
 HOST-SUFFIX,crs.baidu.com,REJECT
-HOST-SUFFIX,crs.cr.adobe.com,REJECT
 HOST-SUFFIX,crwdcntrl.net,REJECT
 HOST-SUFFIX,crypto-loot.com,REJECT
 HOST-SUFFIX,cryptoloot.org,REJECT
@@ -4700,7 +4671,6 @@ HOST-SUFFIX,cyylove.com,REJECT
 HOST-SUFFIX,cz.ifeng0.com,REJECT
 HOST-SUFFIX,cz01016102.cg2017.com,REJECT
 HOST-SUFFIX,cz01016102.ms758.com,REJECT
-HOST-SUFFIX,czd367.com,REJECT
 HOST-SUFFIX,czdqhyo1.net,REJECT
 HOST-SUFFIX,czf.cchfjz.com,REJECT
 HOST-SUFFIX,czghjt.com,REJECT
@@ -4933,6 +4903,8 @@ HOST-SUFFIX,databank.air.yoyi.com.cn,REJECT
 HOST-SUFFIX,databank.yoyi.com.cn,REJECT
 HOST-SUFFIX,datacapture.serving-sys.com,REJECT
 HOST-SUFFIX,datacollection.uve.weibo.com,REJECT
+HOST-SUFFIX,datacollector-drcn.dt.dbankcloud.cn,REJECT
+HOST-SUFFIX,datacollector-drcn.dt.hicloud.com,REJECT
 HOST-SUFFIX,datacollector-dre.dt.hicloud.com,REJECT
 HOST-SUFFIX,datacollector-sea.soulapp.cn,REJECT
 HOST-SUFFIX,datafastguru.info,REJECT
@@ -4983,6 +4955,7 @@ HOST-SUFFIX,dcvbnzss.xyz,REJECT
 HOST-SUFFIX,dcvefz.xyz,REJECT
 HOST-SUFFIX,dcw.hdswgc.com,REJECT
 HOST-SUFFIX,dcxdtp.com,REJECT
+HOST-SUFFIX,dd-static.jd.com,REJECT
 HOST-SUFFIX,dd.70yst.com,REJECT
 HOST-SUFFIX,dd.dante2007.com,REJECT
 HOST-SUFFIX,dd.iask.cn,REJECT
@@ -5096,7 +5069,6 @@ HOST-SUFFIX,dfkd.xyz,REJECT
 HOST-SUFFIX,dfsj8050.ahyyxpk.com,REJECT
 HOST-SUFFIX,dfstt5031.ayhnb.cn,REJECT
 HOST-SUFFIX,dfsvhv88.com,REJECT
-HOST-SUFFIX,dftveb.xn--6krw8b915a62m.com,REJECT
 HOST-SUFFIX,dfx.shhuixiangwuliu.com,REJECT
 HOST-SUFFIX,dfx.vnnv777.cn,REJECT
 HOST-SUFFIX,dfxwdc.com,REJECT
@@ -5145,7 +5117,6 @@ HOST-SUFFIX,dig.qbao.com,REJECT
 HOST-SUFFIX,digdug.divxnetworks.com,REJECT
 HOST-SUFFIX,dikematou.com,REJECT
 HOST-SUFFIX,dikmnhyxz.xyz,REJECT
-HOST-SUFFIX,dimcxt191r.cn,REJECT
 HOST-SUFFIX,dimg1.sz.net.cn,REJECT
 HOST-SUFFIX,ding.cxzudwk.com,REJECT
 HOST-SUFFIX,dingjiwangluo.com,REJECT
@@ -5405,7 +5376,6 @@ HOST-SUFFIX,dqq.lnfund.org.cn,REJECT
 HOST-SUFFIX,dqsft.com,REJECT
 HOST-SUFFIX,dr.holaworld.cn,REJECT
 HOST-SUFFIX,dragoncent.com,REJECT
-HOST-SUFFIX,dragonparking.com,REJECT
 HOST-SUFFIX,drawfxk.com,REJECT
 HOST-SUFFIX,drbdlx.cn,REJECT
 HOST-SUFFIX,drd.hauchi.com.tw,REJECT
@@ -5434,14 +5404,11 @@ HOST-SUFFIX,ds.serving-sys.com,REJECT
 HOST-SUFFIX,ds4x53xfg4f53gh453h.top,REJECT
 HOST-SUFFIX,dsadas.hydp188.com,REJECT
 HOST-SUFFIX,dsaeerf.com,REJECT
-HOST-SUFFIX,dsawdsc.com,REJECT
 HOST-SUFFIX,dsbjdeh.cn,REJECT
 HOST-SUFFIX,dsbt7.com,REJECT
 HOST-SUFFIX,dsdklnks.com,REJECT
 HOST-SUFFIX,dshapv.xyz,REJECT
-HOST-SUFFIX,dshasdzxc.com,REJECT
 HOST-SUFFIX,dshrx.com,REJECT
-HOST-SUFFIX,dshtyubnjgvmb.com,REJECT
 HOST-SUFFIX,dsjsee.dqgpb.com,REJECT
 HOST-SUFFIX,dslenggui.com,REJECT
 HOST-SUFFIX,dsp-api-cn.metricslinks.com,REJECT
@@ -5489,7 +5456,6 @@ HOST-SUFFIX,duapp.com,REJECT
 HOST-SUFFIX,duclick.baidu.com,REJECT
 HOST-SUFFIX,dugbvb.com,REJECT
 HOST-SUFFIX,dugesheying.com,REJECT
-HOST-SUFFIX,dui.suiji.red,REJECT
 HOST-SUFFIX,duier.top,REJECT
 HOST-SUFFIX,duiwai.baidu.com,REJECT
 HOST-SUFFIX,dumedia.ru,REJECT
@@ -5546,10 +5512,8 @@ HOST-SUFFIX,dxprla.m.qxs.la,REJECT
 HOST-SUFFIX,dxqck.com,REJECT
 HOST-SUFFIX,dxssiyi.com,REJECT
 HOST-SUFFIX,dxwsty.cn,REJECT
-HOST-SUFFIX,dxyeyf6ecy.adobe.io,REJECT
 HOST-SUFFIX,dxzky.love,REJECT
 HOST-SUFFIX,dy44.live,REJECT
-HOST-SUFFIX,dy47.live,REJECT
 HOST-SUFFIX,dyb.jdcbuy.com,REJECT
 HOST-SUFFIX,dycloud.volces.com,REJECT
 HOST-SUFFIX,dycwt.cn,REJECT
@@ -5564,8 +5528,6 @@ HOST-SUFFIX,dynamic.aol.com,REJECT
 HOST-SUFFIX,dynamic.zol.com.cn,REJECT
 HOST-SUFFIX,dyp2p-ali.douyucdn.cn,REJECT
 HOST-SUFFIX,dyp2p-hw.douyucdn.cn,REJECT
-HOST-SUFFIX,dysohvv.com,REJECT
-HOST-SUFFIX,dyzt55url8.adobe.io,REJECT
 HOST-SUFFIX,dz2017.zdzxyplyt.com,REJECT
 HOST-SUFFIX,dzais.com,REJECT
 HOST-SUFFIX,dzfzfv.xyz,REJECT
@@ -5811,7 +5773,6 @@ HOST-SUFFIX,e49.xyz,REJECT
 HOST-SUFFIX,e54.e5449949.vip,REJECT
 HOST-SUFFIX,e5m2gp.sujev.cn,REJECT
 HOST-SUFFIX,e5nnk.com,REJECT
-HOST-SUFFIX,e61auf6t8.cc,REJECT
 HOST-SUFFIX,e7001.com,REJECT
 HOST-SUFFIX,e7002.com,REJECT
 HOST-SUFFIX,e7009.com,REJECT
@@ -5989,7 +5950,6 @@ HOST-SUFFIX,ercnrxa.cn,REJECT
 HOST-SUFFIX,erdoscs.com,REJECT
 HOST-SUFFIX,erebor.douban.com,REJECT
 HOST-SUFFIX,erfskhnpter.xyz,REJECT
-HOST-SUFFIX,ergodicitytech.com,REJECT
 HOST-SUFFIX,erjiyouhuiquan.com,REJECT
 HOST-SUFFIX,erlirscid.com,REJECT
 HOST-SUFFIX,err.ifengcloud.ifeng.com,REJECT
@@ -6044,7 +6004,6 @@ HOST-SUFFIX,eva.csslcloud.net,REJECT
 HOST-SUFFIX,eva.ucas.com,REJECT
 HOST-SUFFIX,evb0gxo.icu,REJECT
 HOST-SUFFIX,evbb.xyz,REJECT
-HOST-SUFFIX,evdbcnk.cn,REJECT
 HOST-SUFFIX,evefashion.cn,REJECT
 HOST-SUFFIX,event.dashisx.com,REJECT
 HOST-SUFFIX,event.ksosoft.com,REJECT
@@ -6118,7 +6077,6 @@ HOST-SUFFIX,ezu6rd5.houge.in,REJECT
 HOST-SUFFIX,ezucods.cn,REJECT
 HOST-SUFFIX,f.360.cn,REJECT
 HOST-SUFFIX,f.520tingshu.com,REJECT
-HOST-SUFFIX,f.8fenxiang.com,REJECT
 HOST-SUFFIX,f.airstar.com,REJECT
 HOST-SUFFIX,f.doodlemobile.com,REJECT
 HOST-SUFFIX,f.f70123.com,REJECT
@@ -6154,7 +6112,6 @@ HOST-SUFFIX,f6ce.com,REJECT
 HOST-SUFFIX,f70123.com,REJECT
 HOST-SUFFIX,f77j6t2b.com,REJECT
 HOST-SUFFIX,f77xv3.top,REJECT
-HOST-SUFFIX,f7853.com,REJECT
 HOST-SUFFIX,f7qh.top,REJECT
 HOST-SUFFIX,f8272.com,REJECT
 HOST-SUFFIX,f8ejqxp.cn,REJECT
@@ -6249,6 +6206,7 @@ HOST-SUFFIX,feedback-c.zijieapi.com,REJECT
 HOST-SUFFIX,feedback.whalecloud.com,REJECT
 HOST-SUFFIX,feeds.logicbuy.com,REJECT
 HOST-SUFFIX,feeds.videosz.com,REJECT
+HOST-SUFFIX,feeds.vivo.com.cn,REJECT
 HOST-SUFFIX,feedsplat.vivo.com.cn,REJECT
 HOST-SUFFIX,fei232.bhzje7ua9.com,REJECT
 HOST-SUFFIX,feidalu.com,REJECT
@@ -6303,8 +6261,6 @@ HOST-SUFFIX,fhrl2018.com,REJECT
 HOST-SUFFIX,fhsmtrnsfnt.com,REJECT
 HOST-SUFFIX,fhvbhx.xyz,REJECT
 HOST-SUFFIX,fi11aa198.com,REJECT
-HOST-SUFFIX,fi11av37.com,REJECT
-HOST-SUFFIX,fi11av39.com,REJECT
 HOST-SUFFIX,fifzsym.top,REJECT
 HOST-SUFFIX,fiktvlnc.icu,REJECT
 HOST-SUFFIX,file-yuedu.iqiyi.com,REJECT
@@ -6464,7 +6420,6 @@ HOST-SUFFIX,fujifood.hk,REJECT
 HOST-SUFFIX,fujincenter.com,REJECT
 HOST-SUFFIX,fuliwang.cc,REJECT
 HOST-SUFFIX,fullstory.com,REJECT
-HOST-SUFFIX,fullvids.space,REJECT
 HOST-SUFFIX,fumanhua88.info,REJECT
 HOST-SUFFIX,fumiad.dxys.pro,REJECT
 HOST-SUFFIX,fun.360.cn,REJECT
@@ -6506,7 +6461,6 @@ HOST-SUFFIX,fydgold132.com,REJECT
 HOST-SUFFIX,fyshvb.cn,REJECT
 HOST-SUFFIX,fytza.cn,REJECT
 HOST-SUFFIX,fz.letv.com,REJECT
-HOST-SUFFIX,fz7erebwy.vip,REJECT
 HOST-SUFFIX,fz863.com,REJECT
 HOST-SUFFIX,fzmf.cn,REJECT
 HOST-SUFFIX,fzz.cloud.1234507.com,REJECT
@@ -6566,7 +6520,6 @@ HOST-SUFFIX,g2.ousns.net,REJECT
 HOST-SUFFIX,g3.iqilu.com,REJECT
 HOST-SUFFIX,g3.letv.com,REJECT
 HOST-SUFFIX,g4.iqilu.com,REJECT
-HOST-SUFFIX,g6afvmg48.cc,REJECT
 HOST-SUFFIX,g7h69h29cx.com,REJECT
 HOST-SUFFIX,g7htk7ls7.com,REJECT
 HOST-SUFFIX,g94.cn,REJECT
@@ -6964,7 +6917,6 @@ HOST-SUFFIX,guomob.com,REJECT
 HOST-SUFFIX,guoshennet.com,REJECT
 HOST-SUFFIX,guqsqfmi.com,REJECT
 HOST-SUFFIX,gushi.network,REJECT
-HOST-SUFFIX,guzg78logz.adobe.io,REJECT
 HOST-SUFFIX,guzsjdl.cn,REJECT
 HOST-SUFFIX,gvbhae0.com,REJECT
 HOST-SUFFIX,gvideo.qpic.cn,REJECT
@@ -6973,7 +6925,6 @@ HOST-SUFFIX,gw1jvhs.com,REJECT
 HOST-SUFFIX,gw5.push.mcp.weibo.cn,REJECT
 HOST-SUFFIX,gw6.push.mcp.weibo.cn,REJECT
 HOST-SUFFIX,gw630.com,REJECT
-HOST-SUFFIX,gw8gfjbso5.adobe.io,REJECT
 HOST-SUFFIX,gwertyuadf.com,REJECT
 HOST-SUFFIX,gwg51.com,REJECT
 HOST-SUFFIX,gwgp-mfx29upvtet.n.bdcloudapi.com,REJECT
@@ -7041,7 +6992,6 @@ HOST-SUFFIX,h01.hotrank.com.tw,REJECT
 HOST-SUFFIX,h1.18sd.cn,REJECT
 HOST-SUFFIX,h1v3fa.com,REJECT
 HOST-SUFFIX,h2.18sd.cn,REJECT
-HOST-SUFFIX,h21n.top,REJECT
 HOST-SUFFIX,h2ji5.xyz,REJECT
 HOST-SUFFIX,h2tcbox.baidu.com,REJECT
 HOST-SUFFIX,h45pmx1.cn,REJECT
@@ -7096,7 +7046,6 @@ HOST-SUFFIX,hao.tiandi.com,REJECT
 HOST-SUFFIX,hao.uc.cn,REJECT
 HOST-SUFFIX,hao123.xywy.com,REJECT
 HOST-SUFFIX,hao123rt.com,REJECT
-HOST-SUFFIX,hao45.click,REJECT
 HOST-SUFFIX,hao549.com,REJECT
 HOST-SUFFIX,hao61.net,REJECT
 HOST-SUFFIX,hao916.com,REJECT
@@ -7317,7 +7266,6 @@ HOST-SUFFIX,hmjs.cnmo-img.com.cn,REJECT
 HOST-SUFFIX,hmp33.com,REJECT
 HOST-SUFFIX,hmttoly.com,REJECT
 HOST-SUFFIX,hmyangshengji.com,REJECT
-HOST-SUFFIX,hn.bfvvs.com,REJECT
 HOST-SUFFIX,hnasd.com,REJECT
 HOST-SUFFIX,hnbhrt.xyz,REJECT
 HOST-SUFFIX,hncadh.com,REJECT
@@ -7505,6 +7453,7 @@ HOST-SUFFIX,hw6.com,REJECT
 HOST-SUFFIX,hwfoct.icu,REJECT
 HOST-SUFFIX,hwgzp5.com,REJECT
 HOST-SUFFIX,hwivedn.icu,REJECT
+HOST-SUFFIX,hwmov.a.yximgs.com,REJECT
 HOST-SUFFIX,hwnod.xyz,REJECT
 HOST-SUFFIX,hwpub-s01-drcn.cloud.dbankcloud.cn,REJECT
 HOST-SUFFIX,hwt.player888.cn,REJECT
@@ -7644,7 +7593,6 @@ HOST-SUFFIX,ibozys.cn,REJECT
 HOST-SUFFIX,ibqkjbw.com,REJECT
 HOST-SUFFIX,ibreeno.com,REJECT
 HOST-SUFFIX,ibwqfpo.xyz,REJECT
-HOST-SUFFIX,ic.adobe.io,REJECT
 HOST-SUFFIX,ic.wps.cn,REJECT
 HOST-SUFFIX,icast.cn,REJECT
 HOST-SUFFIX,icdxc.com,REJECT
@@ -8054,6 +8002,7 @@ HOST-SUFFIX,ip.tianqiapi.com,REJECT
 HOST-SUFFIX,ip.ws.126.net,REJECT
 HOST-SUFFIX,ip1398.com,REJECT
 HOST-SUFFIX,ip2.pxene.com,REJECT
+HOST-SUFFIX,ipad,REJECT
 HOST-SUFFIX,ipadf.xyz,REJECT
 HOST-SUFFIX,iparty.asia,REJECT
 HOST-SUFFIX,ipc08dt.com,REJECT
@@ -8145,6 +8094,7 @@ HOST-SUFFIX,ivy.pclady.com.cn,REJECT
 HOST-SUFFIX,ivy.pconline.com.cn,REJECT
 HOST-SUFFIX,ivzfpwm.cn,REJECT
 HOST-SUFFIX,iwan.sogou.com,REJECT
+HOST-SUFFIX,iwanad.baidu.com,REJECT
 HOST-SUFFIX,iweiweb.com,REJECT
 HOST-SUFFIX,iwuaym.icu,REJECT
 HOST-SUFFIX,ixav-cse.avlyun.com,REJECT
@@ -8192,14 +8142,12 @@ HOST-SUFFIX,j.zlszw.com,REJECT
 HOST-SUFFIX,j1.piaobing.com,REJECT
 HOST-SUFFIX,j17.shangc.net,REJECT
 HOST-SUFFIX,j17.xiumu.cn,REJECT
-HOST-SUFFIX,j1u9nlr3k.cc,REJECT
 HOST-SUFFIX,j3.jtezxmpb.xyz,REJECT
 HOST-SUFFIX,j3818xx.cc,REJECT
 HOST-SUFFIX,j520s.gzcl999.cn,REJECT
 HOST-SUFFIX,j5z.cn,REJECT
 HOST-SUFFIX,j5z.cn.w.kunlunaq.com,REJECT
 HOST-SUFFIX,j6u8vwfmbj-1311321840.cos-website.ap-nanjing.myqcloud.com,REJECT
-HOST-SUFFIX,j6xz0.com,REJECT
 HOST-SUFFIX,j6zh4g0.cn,REJECT
 HOST-SUFFIX,j7182.hfxcsl.cn,REJECT
 HOST-SUFFIX,j7ifivzy.icu,REJECT
@@ -8285,7 +8233,6 @@ HOST-SUFFIX,jf0qw.cc,REJECT
 HOST-SUFFIX,jf2v.mnpool.cn,REJECT
 HOST-SUFFIX,jfhe.0769371.com,REJECT
 HOST-SUFFIX,jfm4.pop.baofeng.net,REJECT
-HOST-SUFFIX,jfm522.com,REJECT
 HOST-SUFFIX,jfnkjr.xyz,REJECT
 HOST-SUFFIX,jfqkj.com,REJECT
 HOST-SUFFIX,jfsdiwmnbsk009.top,REJECT
@@ -8933,7 +8880,6 @@ HOST-SUFFIX,kob.adxkj.com,REJECT
 HOST-SUFFIX,kochava.com,REJECT
 HOST-SUFFIX,kod4pc293.com,REJECT
 HOST-SUFFIX,kodfn.xyz,REJECT
-HOST-SUFFIX,kodje3d3d.cc,REJECT
 HOST-SUFFIX,koljnda.com,REJECT
 HOST-SUFFIX,koowo.com,REJECT
 HOST-SUFFIX,kooyum.com,REJECT
@@ -8953,7 +8899,6 @@ HOST-SUFFIX,kqy1.com,REJECT
 HOST-SUFFIX,kqzyfj.com,REJECT
 HOST-SUFFIX,kr.sdykcloud.cn,REJECT
 HOST-SUFFIX,kr.sybspools.com,REJECT
-HOST-SUFFIX,krb8qmdc7.cc,REJECT
 HOST-SUFFIX,kreopbkabsit.com,REJECT
 HOST-SUFFIX,krr894.top,REJECT
 HOST-SUFFIX,krux.net,REJECT
@@ -8964,7 +8909,6 @@ HOST-SUFFIX,ks-p2p.pull.yximgs.com,REJECT
 HOST-SUFFIX,ks.ferlytc.com,REJECT
 HOST-SUFFIX,ks.pull.yximgs.com,REJECT
 HOST-SUFFIX,ks66666661.com,REJECT
-HOST-SUFFIX,ks8kjcefx5jc.me,REJECT
 HOST-SUFFIX,ksadrewrty.com,REJECT
 HOST-SUFFIX,kscly.com,REJECT
 HOST-SUFFIX,ksdayhtj.shop,REJECT
@@ -9089,7 +9033,6 @@ HOST-SUFFIX,lalabaos1026.top,REJECT
 HOST-SUFFIX,lalanuz.cn,REJECT
 HOST-SUFFIX,lalaping.com,REJECT
 HOST-SUFFIX,laljjn.xyz,REJECT
-HOST-SUFFIX,lambda.raidrive.com,REJECT
 HOST-SUFFIX,lamkghx.icu,REJECT
 HOST-SUFFIX,lan.btwan5.com,REJECT
 HOST-SUFFIX,landing.gdtimg.com,REJECT
@@ -9120,8 +9063,6 @@ HOST-SUFFIX,lc-push.zhihu.com,REJECT
 HOST-SUFFIX,lc.jiathis.com,REJECT
 HOST-SUFFIX,lccfjszp.cn,REJECT
 HOST-SUFFIX,lchzwz.com,REJECT
-HOST-SUFFIX,lcs-cops.adobe.io,REJECT
-HOST-SUFFIX,lcs-robs.adobe.io,REJECT
 HOST-SUFFIX,lcs.baidu.com,REJECT
 HOST-SUFFIX,lcs.dev.surepush.cn,REJECT
 HOST-SUFFIX,lcsdk.3g.qq.com,REJECT
@@ -9381,7 +9322,6 @@ HOST-SUFFIX,loandatec.com,REJECT
 HOST-SUFFIX,loanlink.cn,REJECT
 HOST-SUFFIX,loansdk.com,REJECT
 HOST-SUFFIX,lobmuc.cn,REJECT
-HOST-SUFFIX,local.info.g9hc4.cn,REJECT
 HOST-SUFFIX,localnetwork.uop,REJECT
 HOST-SUFFIX,localytics.com,REJECT
 HOST-SUFFIX,locdrop.query.yahoo.com,REJECT
@@ -9500,7 +9440,6 @@ HOST-SUFFIX,logupdate.avlyun.sec.miui.com,REJECT
 HOST-SUFFIX,logv2.ireader.com,REJECT
 HOST-SUFFIX,logwebs.kugou.com,REJECT
 HOST-SUFFIX,logx.optimizely.com,REJECT
-HOST-SUFFIX,lohdnyz.cn,REJECT
 HOST-SUFFIX,loispp.com,REJECT
 HOST-SUFFIX,loje863.cc,REJECT
 HOST-SUFFIX,lokindt.com,REJECT
@@ -9525,7 +9464,6 @@ HOST-SUFFIX,lovfp.com,REJECT
 HOST-SUFFIX,lowadec.cn,REJECT
 HOST-SUFFIX,lp.jiuzhilan.com,REJECT
 HOST-SUFFIX,lp.startapp.com,REJECT
-HOST-SUFFIX,lp011.click,REJECT
 HOST-SUFFIX,lp1901.com,REJECT
 HOST-SUFFIX,lpasdfgwer.com,REJECT
 HOST-SUFFIX,lpeolfa.top,REJECT
@@ -9638,6 +9576,7 @@ HOST-SUFFIX,lzmvcrp.icu,REJECT
 HOST-SUFFIX,lzzzjx.xyz,REJECT
 HOST-SUFFIX,m-78.jp,REJECT
 HOST-SUFFIX,m-adash.m.taobao.com,REJECT
+HOST-SUFFIX,m-adnet.dutils.com,REJECT
 HOST-SUFFIX,m-adnet.hiaiabc.com,REJECT
 HOST-SUFFIX,m-cloud.zhihu.com,REJECT
 HOST-SUFFIX,m-game.book.qq.com,REJECT
@@ -9836,7 +9775,6 @@ HOST-SUFFIX,m.laoqu123.com,REJECT
 HOST-SUFFIX,m.lfdydk.com,REJECT
 HOST-SUFFIX,m.lovezhishou.com,REJECT
 HOST-SUFFIX,m.lusrg.cn,REJECT
-HOST-SUFFIX,m.lwlm-nideta.cc,REJECT
 HOST-SUFFIX,m.lyjz001.com,REJECT
 HOST-SUFFIX,m.lzida.com,REJECT
 HOST-SUFFIX,m.lzytt.com,REJECT
@@ -10099,7 +10037,6 @@ HOST-SUFFIX,map.thb205.com,REJECT
 HOST-SUFFIX,maphuahin.com,REJECT
 HOST-SUFFIX,mapi.bestpay.com.cn,REJECT
 HOST-SUFFIX,maplehaze.cn,REJECT
-HOST-SUFFIX,maplocatesdksnapshot.d.meituan.net,REJECT
 HOST-SUFFIX,mapp.360.cn,REJECT
 HOST-SUFFIX,mapp.qzone.qq.com,REJECT
 HOST-SUFFIX,mapping.yoyi.com.cn,REJECT
@@ -10171,6 +10108,7 @@ HOST-SUFFIX,mc.hujiang.com,REJECT
 HOST-SUFFIX,mc.muhtbnd.cn,REJECT
 HOST-SUFFIX,mc.yandex.com,REJECT
 HOST-SUFFIX,mc.yandex.ru,REJECT
+HOST-SUFFIX,mc2jm0545vj420i4qbr2bds8q1pocd8jlfr887i10c0hdlsccqqfun19.saxysec.com,REJECT
 HOST-SUFFIX,mcdn.kandian.qq.com,REJECT
 HOST-SUFFIX,mcdwfed.cn,REJECT
 HOST-SUFFIX,mcgi.v.qq.com,REJECT
@@ -10274,7 +10212,6 @@ HOST-SUFFIX,metrics-collector.xaidc.com,REJECT
 HOST-SUFFIX,metrics-dra.dt.hicloud.com,REJECT
 HOST-SUFFIX,metrics-drcn.dt.dbankcloud.cn,REJECT
 HOST-SUFFIX,metrics-drcn.dt.hihonorcloud.com,REJECT
-HOST-SUFFIX,metrics-picture.d.meituan.net,REJECT
 HOST-SUFFIX,metrics.cnn.com,REJECT
 HOST-SUFFIX,metrics.data.hicloud.com,REJECT
 HOST-SUFFIX,metrics.dt.dbankcloud.cn,REJECT
@@ -10393,7 +10330,6 @@ HOST-SUFFIX,mixpanel.com,REJECT
 HOST-SUFFIX,miyushu.com,REJECT
 HOST-SUFFIX,mj70.cn,REJECT
 HOST-SUFFIX,mjg0310.com,REJECT
-HOST-SUFFIX,mjhsghnwg.xyz,REJECT
 HOST-SUFFIX,mjs.csyymp4.com,REJECT
 HOST-SUFFIX,mkitgfs.com,REJECT
 HOST-SUFFIX,mkjnba.com,REJECT
@@ -10526,7 +10462,6 @@ HOST-SUFFIX,monitor.qq.com,REJECT
 HOST-SUFFIX,monitor.uu.qq.com,REJECT
 HOST-SUFFIX,monitor.v2.tcyad.com,REJECT
 HOST-SUFFIX,monott.ad.xelements.cn,REJECT
-HOST-SUFFIX,monroe4825edcs.xyz,REJECT
 HOST-SUFFIX,monsteredward.com,REJECT
 HOST-SUFFIX,moobtcnse.xyz,REJECT
 HOST-SUFFIX,moodoocrv.com.cn,REJECT
@@ -10670,7 +10605,6 @@ HOST-SUFFIX,muxing.city,REJECT
 HOST-SUFFIX,muyxmmz.cn,REJECT
 HOST-SUFFIX,muzy99.top,REJECT
 HOST-SUFFIX,mv71.top,REJECT
-HOST-SUFFIX,mv8l4bj34.cc,REJECT
 HOST-SUFFIX,mvads.kugou.com,REJECT
 HOST-SUFFIX,mvamnng.cn,REJECT
 HOST-SUFFIX,mvconf.cloud.360safe.com,REJECT
@@ -10699,7 +10633,6 @@ HOST-SUFFIX,myads.cc,REJECT
 HOST-SUFFIX,mycleanmymac.com,REJECT
 HOST-SUFFIX,mydas.mobi,REJECT
 HOST-SUFFIX,mydisplay.ctfile.com,REJECT
-HOST-SUFFIX,myehm.xyz,REJECT
 HOST-SUFFIX,myes.youku.com,REJECT
 HOST-SUFFIX,myexpendd.xyz,REJECT
 HOST-SUFFIX,myfenxi.com,REJECT
@@ -10796,7 +10729,6 @@ HOST-SUFFIX,ndct-data.video.iqiyi.com,REJECT
 HOST-SUFFIX,ndfsl.com,REJECT
 HOST-SUFFIX,ndqcz0e.xyz,REJECT
 HOST-SUFFIX,ndtzx.com,REJECT
-HOST-SUFFIX,ndujy.xyz,REJECT
 HOST-SUFFIX,ndy.code.weddingeeos.com,REJECT
 HOST-SUFFIX,ne.1rtb.com,REJECT
 HOST-SUFFIX,ne9377.com,REJECT
@@ -10845,13 +10777,13 @@ HOST-SUFFIX,news.l.qq.com,REJECT
 HOST-SUFFIX,news.mpush.qq.com,REJECT
 HOST-SUFFIX,news.push.126.net,REJECT
 HOST-SUFFIX,news.s9377.com,REJECT
+HOST-SUFFIX,news.ssp.qq.com,REJECT
 HOST-SUFFIX,news.xueyanshan.com,REJECT
 HOST-SUFFIX,newsc.html5.qq.com,REJECT
 HOST-SUFFIX,newspage.xilu.com,REJECT
 HOST-SUFFIX,newspush.sinajs.cn,REJECT
 HOST-SUFFIX,newswifiapi.dfshurufa.com,REJECT
 HOST-SUFFIX,newton-api.ele.me,REJECT
-HOST-SUFFIX,newton5194sctf.xyz,REJECT
 HOST-SUFFIX,newvoice.chiq5.smart-tv.cn,REJECT
 HOST-SUFFIX,newwcrsed.com,REJECT
 HOST-SUFFIX,nex.163.com,REJECT
@@ -10868,7 +10800,6 @@ HOST-SUFFIX,nfgnxkd.top,REJECT
 HOST-SUFFIX,nfh.cnshef.com,REJECT
 HOST-SUFFIX,nfl9j.com,REJECT
 HOST-SUFFIX,nflks.cn,REJECT
-HOST-SUFFIX,nfnykg.xn--6krw8b915a62m.com,REJECT
 HOST-SUFFIX,nftjjw.com,REJECT
 HOST-SUFFIX,ng8f.top,REJECT
 HOST-SUFFIX,ngads.go.com,REJECT
@@ -10881,7 +10812,6 @@ HOST-SUFFIX,nhjkm.com,REJECT
 HOST-SUFFIX,nhjsw.cn,REJECT
 HOST-SUFFIX,nhpwwd.cn,REJECT
 HOST-SUFFIX,nhscv.cn,REJECT
-HOST-SUFFIX,nht4628c1.cc,REJECT
 HOST-SUFFIX,nhyvhmvw.com,REJECT
 HOST-SUFFIX,niaideren.icu,REJECT
 HOST-SUFFIX,niangaoxiansheng.com,REJECT
@@ -10931,7 +10861,6 @@ HOST-SUFFIX,njwxh.com,REJECT
 HOST-SUFFIX,njxczy.com,REJECT
 HOST-SUFFIX,njzhimao.cn,REJECT
 HOST-SUFFIX,njzyjy.cn,REJECT
-HOST-SUFFIX,nkadc.xyz,REJECT
 HOST-SUFFIX,nkeo.top,REJECT
 HOST-SUFFIX,nkfkm.cn,REJECT
 HOST-SUFFIX,nkjnvk73290.com,REJECT
@@ -10943,7 +10872,6 @@ HOST-SUFFIX,nlog.baidu.com,REJECT
 HOST-SUFFIX,nlvgxr.xyz,REJECT
 HOST-SUFFIX,nlyuuy.cn,REJECT
 HOST-SUFFIX,nmbtedu.com,REJECT
-HOST-SUFFIX,nmcnbgp.cn,REJECT
 HOST-SUFFIX,nmdotj.xyz,REJECT
 HOST-SUFFIX,nmetrics.samsung.com,REJECT
 HOST-SUFFIX,nmgyllh.cn,REJECT
@@ -11035,7 +10963,6 @@ HOST-SUFFIX,nwgfzjdjhm2.xyz,REJECT
 HOST-SUFFIX,nwwap.com,REJECT
 HOST-SUFFIX,nxhwvt.xyz,REJECT
 HOST-SUFFIX,nxnjw.com,REJECT
-HOST-SUFFIX,nxnzad.com,REJECT
 HOST-SUFFIX,nxrhs.com,REJECT
 HOST-SUFFIX,nxrxt.con,REJECT
 HOST-SUFFIX,nxxyjn.com,REJECT
@@ -11140,7 +11067,6 @@ HOST-SUFFIX,oiuqwppcsdf.com,REJECT
 HOST-SUFFIX,oiwlnlu.com,REJECT
 HOST-SUFFIX,oj5296.xxin97.com,REJECT
 HOST-SUFFIX,ojbkmcsdx.xyz,REJECT
-HOST-SUFFIX,ojen23sdg.cc,REJECT
 HOST-SUFFIX,ojngisbfwwyp.com,REJECT
 HOST-SUFFIX,ok-11-cai.cc,REJECT
 HOST-SUFFIX,ok.432kkk.com,REJECT
@@ -11172,6 +11098,7 @@ HOST-SUFFIX,omg.inte.sogoucdn.com,REJECT
 HOST-SUFFIX,omgid.qq.com,REJECT
 HOST-SUFFIX,omgmta.play.aiseet.atianqi.com,REJECT
 HOST-SUFFIX,omgmta.play.ott.video.qq.com,REJECT
+HOST-SUFFIX,omgmta.qq.com,REJECT
 HOST-SUFFIX,omgmta1.qq.com,REJECT
 HOST-SUFFIX,omhoa.com,REJECT
 HOST-SUFFIX,ommbqw.icu,REJECT
@@ -11236,6 +11163,7 @@ HOST-SUFFIX,openapi-news.meizu.com,REJECT
 HOST-SUFFIX,openapi.guanjia.qq.com,REJECT
 HOST-SUFFIX,openapi.vivo.com.cn,REJECT
 HOST-SUFFIX,openbox.mobilem.360.cn,REJECT
+HOST-SUFFIX,opencdnbaiduwm.jomodns.com,REJECT
 HOST-SUFFIX,opencdnpddpic2.cdn.vsjwtcdn.com,REJECT
 HOST-SUFFIX,opencdnpddvod2.jomodns.com,REJECT
 HOST-SUFFIX,opencollective.com,REJECT
@@ -11390,8 +11318,6 @@ HOST-SUFFIX,p1.adkwai.com,REJECT
 HOST-SUFFIX,p1.qinsx.cn,REJECT
 HOST-SUFFIX,p10528-ad-server.ejoy.com,REJECT
 HOST-SUFFIX,p11q.cn,REJECT
-HOST-SUFFIX,p13n-mr.adobe.io,REJECT
-HOST-SUFFIX,p13n.adobe.io,REJECT
 HOST-SUFFIX,p2-ad.adbkwai.com,REJECT
 HOST-SUFFIX,p2-ad.adkwai.com,REJECT
 HOST-SUFFIX,p2-ad.adukwai.com,REJECT
@@ -11444,11 +11370,11 @@ HOST-SUFFIX,p5-be-pack-sign.pglstatp-toutiao.com,REJECT
 HOST-SUFFIX,p52q.cn,REJECT
 HOST-SUFFIX,p555.cc,REJECT
 HOST-SUFFIX,p6-ad-sign.byteimg.com,REJECT
+HOST-SUFFIX,p6-ad.adukwai.com,REJECT
 HOST-SUFFIX,p6-ad.byteimg.com,REJECT
 HOST-SUFFIX,p6-be-pack-sign.pglstatp-toutiao.com,REJECT
 HOST-SUFFIX,p6-ecom-qualification-sign.ecombdimg.com,REJECT
 HOST-SUFFIX,p66-ad.adkwai.com,REJECT
-HOST-SUFFIX,p7uxzbht8h.adobe.io,REJECT
 HOST-SUFFIX,p8u.hinet.net,REJECT
 HOST-SUFFIX,p9-be-pack-sign.pglstatp-toutiao.com,REJECT
 HOST-SUFFIX,p9-developer-sign.bytemaimg.com,REJECT
@@ -11626,8 +11552,6 @@ HOST-SUFFIX,pglstatp-toutiao.com,REJECT
 HOST-SUFFIX,pgszp.cn,REJECT
 HOST-SUFFIX,pgy.xiaohongshu.com,REJECT
 HOST-SUFFIX,pgznt.cn,REJECT
-HOST-SUFFIX,ph0f2h2csf.adobe.io,REJECT
-HOST-SUFFIX,phef2h2csf.adobe.io,REJECT
 HOST-SUFFIX,phfqumvi.xyz,REJECT
 HOST-SUFFIX,phloxsub73ulata.com,REJECT
 HOST-SUFFIX,phoorned.com,REJECT
@@ -11638,7 +11562,6 @@ HOST-SUFFIX,photo.shyexiang.cn,REJECT
 HOST-SUFFIX,photo.welldex.cn,REJECT
 HOST-SUFFIX,photo.xunhuaji.cn,REJECT
 HOST-SUFFIX,photo.zhanhevr.cn,REJECT
-HOST-SUFFIX,photos.adobe.io,REJECT
 HOST-SUFFIX,photozoomchina.com,REJECT
 HOST-SUFFIX,phpad.cqnews.net,REJECT
 HOST-SUFFIX,phputils.wc-os.com,REJECT
@@ -11684,7 +11607,6 @@ HOST-SUFFIX,pica-a-display.diwodiwo.xyz,REJECT
 HOST-SUFFIX,pica-ad-api.diwodiwo.xyz,REJECT
 HOST-SUFFIX,picgg.idti.cn,REJECT
 HOST-SUFFIX,pick.isxyrzo.com,REJECT
-HOST-SUFFIX,picnewsss.com,REJECT
 HOST-SUFFIX,picsinfog.com,REJECT
 HOST-SUFFIX,picture.duokan.com,REJECT
 HOST-SUFFIX,picturesquefilms.net,REJECT
@@ -11750,7 +11672,6 @@ HOST-SUFFIX,pkvgbk.com,REJECT
 HOST-SUFFIX,pl.cp31.ott.cibntv.net,REJECT
 HOST-SUFFIX,pl108258.puserving.com,REJECT
 HOST-SUFFIX,pl14369502.puserving.com,REJECT
-HOST-SUFFIX,planet-vids.online,REJECT
 HOST-SUFFIX,plat.videojj.com,REJECT
 HOST-SUFFIX,platform.instagram.com,REJECT
 HOST-SUFFIX,platform.twitter.com,REJECT
@@ -11941,6 +11862,7 @@ HOST-SUFFIX,ps.browser.qq.com,REJECT
 HOST-SUFFIX,psb.lenovomm.com,REJECT
 HOST-SUFFIX,psfq.gou.sogou.com,REJECT
 HOST-SUFFIX,psma02.com,REJECT
+HOST-SUFFIX,pss.alicdn.com,REJECT
 HOST-SUFFIX,pstun.kugou.com,REJECT
 HOST-SUFFIX,pstvvb.xyz,REJECT
 HOST-SUFFIX,ptauxofi.net,REJECT
@@ -12149,7 +12071,6 @@ HOST-SUFFIX,qiaolianshu.com,REJECT
 HOST-SUFFIX,qiaopiguniang.com,REJECT
 HOST-SUFFIX,qichetansuo.com,REJECT
 HOST-SUFFIX,qichexin.com,REJECT
-HOST-SUFFIX,qiehdybvjm.com,REJECT
 HOST-SUFFIX,qiezibenpao.com,REJECT
 HOST-SUFFIX,qifake.com,REJECT
 HOST-SUFFIX,qifjksdqwd.xyz,REJECT
@@ -12217,7 +12138,6 @@ HOST-SUFFIX,qosp.msg.71.am,REJECT
 HOST-SUFFIX,qouy029.top,REJECT
 HOST-SUFFIX,qowfknlds.net,REJECT
 HOST-SUFFIX,qp.yunanfuwuqi.com,REJECT
-HOST-SUFFIX,qp89pj.com,REJECT
 HOST-SUFFIX,qpb.sohu.com,REJECT
 HOST-SUFFIX,qpb0.sohu.com,REJECT
 HOST-SUFFIX,qpb1.sohu.com,REJECT
@@ -12306,7 +12226,6 @@ HOST-SUFFIX,qweqwe.mctvhp.cn,REJECT
 HOST-SUFFIX,qwer220.cn,REJECT
 HOST-SUFFIX,qwerhao.com,REJECT
 HOST-SUFFIX,qwertyuadf.com,REJECT
-HOST-SUFFIX,qwiudbnaiio.com,REJECT
 HOST-SUFFIX,qwrnkpow.com,REJECT
 HOST-SUFFIX,qxakzox.cn,REJECT
 HOST-SUFFIX,qxjdlf.com,REJECT
@@ -12466,7 +12385,6 @@ HOST-SUFFIX,referrer.disqus.com,REJECT
 HOST-SUFFIX,region1.google-analytics.com,REJECT
 HOST-SUFFIX,regist.fotoable.com,REJECT
 HOST-SUFFIX,register.app.jpy.jp,REJECT
-HOST-SUFFIX,registeridm.com,REJECT
 HOST-SUFFIX,regulationprivilegescan.top,REJECT
 HOST-SUFFIX,reke.at.sohu.com,REJECT
 HOST-SUFFIX,reksaidnslog.security.mihoyo.com,REJECT
@@ -12530,7 +12448,6 @@ HOST-SUFFIX,resource.fjhongbo.com,REJECT
 HOST-SUFFIX,responsys.net,REJECT
 HOST-SUFFIX,restorationbowelsunflower.com,REJECT
 HOST-SUFFIX,results.optimizely.com,REJECT
-HOST-SUFFIX,reszavxz.malunwudi.com,REJECT
 HOST-SUFFIX,ret.xinlongrubber.com,REJECT
 HOST-SUFFIX,rev.fapdu.com,REJECT
 HOST-SUFFIX,revdepo.com,REJECT
@@ -12614,7 +12531,6 @@ HOST-SUFFIX,rotabanner.kulichki.net,REJECT
 HOST-SUFFIX,rotate.ymtracking.com,REJECT
 HOST-SUFFIX,rotator.tradetracker.net,REJECT
 HOST-SUFFIX,rou3.xyz,REJECT
-HOST-SUFFIX,route-stats.d.meituan.net,REJECT
 HOST-SUFFIX,router.bittorrent.com,REJECT
 HOST-SUFFIX,router.gwdang.com,REJECT
 HOST-SUFFIX,rouwhapt.com,REJECT
@@ -12719,7 +12635,6 @@ HOST-SUFFIX,rvyjbwr.cn,REJECT
 HOST-SUFFIX,rvzlobj.cn,REJECT
 HOST-SUFFIX,rwjfs.com,REJECT
 HOST-SUFFIX,rwq.youle55.com,REJECT
-HOST-SUFFIX,rxing.rxyoo.net,REJECT
 HOST-SUFFIX,rxlidz.ink,REJECT
 HOST-SUFFIX,rxwan.com,REJECT
 HOST-SUFFIX,rxyggrq.cn,REJECT
@@ -12851,7 +12766,6 @@ HOST-SUFFIX,s1.s8tu.com,REJECT
 HOST-SUFFIX,s1.ssl.qhres.com,REJECT
 HOST-SUFFIX,s1.tansuotv.com,REJECT
 HOST-SUFFIX,s10.histats.com,REJECT
-HOST-SUFFIX,s1m.mediav.com,REJECT
 HOST-SUFFIX,s2.dnaxddnc.com,REJECT
 HOST-SUFFIX,s2.hiapk.com,REJECT
 HOST-SUFFIX,s2.huoying666.com,REJECT
@@ -12861,7 +12775,6 @@ HOST-SUFFIX,s2.yandui.com,REJECT
 HOST-SUFFIX,s2.zdface.com,REJECT
 HOST-SUFFIX,s2.zdmimg.com,REJECT
 HOST-SUFFIX,s2dcm.com,REJECT
-HOST-SUFFIX,s2m.mediav.com,REJECT
 HOST-SUFFIX,s2rkge.vmgikpw.com,REJECT
 HOST-SUFFIX,s2s.adjust.cn,REJECT
 HOST-SUFFIX,s2s.adjust.com,REJECT
@@ -12870,16 +12783,10 @@ HOST-SUFFIX,s3.pfp.sina.net,REJECT
 HOST-SUFFIX,s3.rongnews.com,REJECT
 HOST-SUFFIX,s364-ad-canl5.nbjz.db9w.com,REJECT
 HOST-SUFFIX,s3d4.cn,REJECT
-HOST-SUFFIX,s3m.mediav.com,REJECT
-HOST-SUFFIX,s3m1.fenxi.com,REJECT
-HOST-SUFFIX,s3m2.fenxi.com,REJECT
-HOST-SUFFIX,s3m3.fenxi.com,REJECT
-HOST-SUFFIX,s3m4.fenxi.com,REJECT
 HOST-SUFFIX,s3t3d2y8.afcdn.net,REJECT
 HOST-SUFFIX,s4.55.la,REJECT
 HOST-SUFFIX,s4.histats.com,REJECT
 HOST-SUFFIX,s400cc.com,REJECT
-HOST-SUFFIX,s4m.mediav.com,REJECT
 HOST-SUFFIX,s4te24u.com,REJECT
 HOST-SUFFIX,s4zqj3m.cn,REJECT
 HOST-SUFFIX,s5.keydot.net,REJECT
@@ -12905,7 +12812,6 @@ HOST-SUFFIX,sacre.cn,REJECT
 HOST-SUFFIX,sacredperpetratorbasketball.com,REJECT
 HOST-SUFFIX,sad.qeo.cn,REJECT
 HOST-SUFFIX,sadata.yixin.com,REJECT
-HOST-SUFFIX,sadbh-kye.com,REJECT
 HOST-SUFFIX,sadsaxd.nlkmp.com,REJECT
 HOST-SUFFIX,safe-aisle.jointreport-switch.com,REJECT
 HOST-SUFFIX,safe.tsgpay.cn,REJECT
@@ -13065,6 +12971,7 @@ HOST-SUFFIX,sdk.renrenjihua.com,REJECT
 HOST-SUFFIX,sdk.singular.net,REJECT
 HOST-SUFFIX,sdk.sipujia.cn,REJECT
 HOST-SUFFIX,sdk.split.io,REJECT
+HOST-SUFFIX,sdk.taobao.com.ailbaba.me,REJECT
 HOST-SUFFIX,sdk.tianmu.mobi,REJECT
 HOST-SUFFIX,sdk.verification.jiguang.cn,REJECT
 HOST-SUFFIX,sdk.zhangyuyidong.cn,REJECT
@@ -13289,7 +13196,6 @@ HOST-SUFFIX,shixunjs.th21333.com,REJECT
 HOST-SUFFIX,shizen-no-megumi.com,REJECT
 HOST-SUFFIX,shjha.top,REJECT
 HOST-SUFFIX,shke.kuuad.com,REJECT
-HOST-SUFFIX,shmszv3r2.cc,REJECT
 HOST-SUFFIX,shoagooy.net,REJECT
 HOST-SUFFIX,shop.admin.yinyuetai.com,REJECT
 HOST-SUFFIX,shop.yinyuetai.com,REJECT
@@ -13397,7 +13303,6 @@ HOST-SUFFIX,sjmxxwyvg.cc,REJECT
 HOST-SUFFIX,sjoy7rq.cn,REJECT
 HOST-SUFFIX,sjucaie2.top,REJECT
 HOST-SUFFIX,sjyhead.icu,REJECT
-HOST-SUFFIX,sk1dupf2k.cc,REJECT
 HOST-SUFFIX,skadsdk.appsflyer.com,REJECT
 HOST-SUFFIX,skatehot.net,REJECT
 HOST-SUFFIX,skchn14.dsgfhl.com,REJECT
@@ -13526,6 +13431,7 @@ HOST-SUFFIX,spapi.i-mobile.co.jp,REJECT
 HOST-SUFFIX,spb.bid.run,REJECT
 HOST-SUFFIX,spcdnpc.i-mobile.co.jp,REJECT
 HOST-SUFFIX,spcnv.i-mobile.co.jp,REJECT
+HOST-SUFFIX,spcode.baidu.com,REJECT
 HOST-SUFFIX,spdeliver.i-mobile.co.jp,REJECT
 HOST-SUFFIX,spdmg-backend.i-mobile.co.jp,REJECT
 HOST-SUFFIX,spdmg.i-mobile.co.jp,REJECT
@@ -13716,7 +13622,6 @@ HOST-SUFFIX,stat.youpin.mi.com,REJECT
 HOST-SUFFIX,statcounter.com,REJECT
 HOST-SUFFIX,stathat.com,REJECT
 HOST-SUFFIX,static-d.iqiyi.com,REJECT
-HOST-SUFFIX,static-ssl.mediav.com,REJECT
 HOST-SUFFIX,static-xl9-ssl.xunlei.com,REJECT
 HOST-SUFFIX,static.addtoany.com,REJECT
 HOST-SUFFIX,static.ads-twitter.com,REJECT
@@ -13736,7 +13641,6 @@ HOST-SUFFIX,static.hotjar.com,REJECT
 HOST-SUFFIX,static.kameleoon.com,REJECT
 HOST-SUFFIX,static.ku6.com,REJECT
 HOST-SUFFIX,static.media.net,REJECT
-HOST-SUFFIX,static.mediav.com,REJECT
 HOST-SUFFIX,static.ptoahaistais.com,REJECT
 HOST-SUFFIX,static.ptqy.gitv.tv,REJECT
 HOST-SUFFIX,static.qblv.qq.com,REJECT
@@ -14063,6 +13967,7 @@ HOST-SUFFIX,taimei-t373.vip,REJECT
 HOST-SUFFIX,taimei-t546.vip,REJECT
 HOST-SUFFIX,tainec.fun,REJECT
 HOST-SUFFIX,taiqingjiu.com,REJECT
+HOST-SUFFIX,tajs.qq.com,REJECT
 HOST-SUFFIX,tajxgs.com,REJECT
 HOST-SUFFIX,takjttz.cn,REJECT
 HOST-SUFFIX,talk.nz.igexin.com,REJECT
@@ -14073,7 +13978,6 @@ HOST-SUFFIX,tanan119.com,REJECT
 HOST-SUFFIX,tangk.top,REJECT
 HOST-SUFFIX,tangoutianxia.com,REJECT
 HOST-SUFFIX,tangram-config.gdt.qq.com,REJECT
-HOST-SUFFIX,tanju.vip,REJECT
 HOST-SUFFIX,tansuotv.com,REJECT
 HOST-SUFFIX,tanwanyx.com,REJECT
 HOST-SUFFIX,tanxlog.istreamsche.com,REJECT
@@ -14108,7 +14012,6 @@ HOST-SUFFIX,targetedmedia.com.cn,REJECT
 HOST-SUFFIX,targetedtopic.com,REJECT
 HOST-SUFFIX,tarqk5.com,REJECT
 HOST-SUFFIX,task.tanx.com,REJECT
-HOST-SUFFIX,tat.pandora.xiaomi.com,REJECT
 HOST-SUFFIX,tatagou.com.cn,REJECT
 HOST-SUFFIX,taxismaned.top,REJECT
 HOST-SUFFIX,tb.code.twyxi.com,REJECT
@@ -14132,6 +14035,7 @@ HOST-SUFFIX,tci.oss-ap-southeast-1.aliyuncs.com,REJECT
 HOST-SUFFIX,tcjy66.cc,REJECT
 HOST-SUFFIX,tcmxmlu.com,REJECT
 HOST-SUFFIX,tcsgcdn.top,REJECT
+HOST-SUFFIX,tcss.qq.com,REJECT
 HOST-SUFFIX,tcuqqhj.icu,REJECT
 HOST-SUFFIX,tcxshop.com,REJECT
 HOST-SUFFIX,tczyt8.cn,REJECT
@@ -14651,7 +14555,6 @@ HOST-SUFFIX,tymh2022.xyz,REJECT
 HOST-SUFFIX,tyrantdb.com,REJECT
 HOST-SUFFIX,tyromn.com,REJECT
 HOST-SUFFIX,tyrsn6di.icu,REJECT
-HOST-SUFFIX,tyrwtm.com,REJECT
 HOST-SUFFIX,tytx.m.cn.miaozhen.com,REJECT
 HOST-SUFFIX,tyu.quanliyouxi.cn,REJECT
 HOST-SUFFIX,tyutuyoo.top,REJECT
@@ -15244,7 +15147,6 @@ HOST-SUFFIX,videondun.com,REJECT
 HOST-SUFFIX,videoproxy.tanx.com,REJECT
 HOST-SUFFIX,videopush.baidu.com,REJECT
 HOST-SUFFIX,vidoomy.com,REJECT
-HOST-SUFFIX,vidsmoon.online,REJECT
 HOST-SUFFIX,vidwkd.com,REJECT
 HOST-SUFFIX,vieldeold.xyz,REJECT
 HOST-SUFFIX,view-apple.com,REJECT
@@ -15347,9 +15249,7 @@ HOST-SUFFIX,vres.kkys7.com,REJECT
 HOST-SUFFIX,vrlvnz.xyz,REJECT
 HOST-SUFFIX,vrr.name,REJECT
 HOST-SUFFIX,vs.funshion.com,REJECT
-HOST-SUFFIX,vs1.szcu.u3.ucweb.com,REJECT
 HOST-SUFFIX,vs19.gzcu.u3.ucweb.com,REJECT
-HOST-SUFFIX,vs2.bjct.u3.ucweb.com,REJECT
 HOST-SUFFIX,vs2.gzcu.u3.ucweb.com,REJECT
 HOST-SUFFIX,vs7.gzcu.u3.ucweb.com,REJECT
 HOST-SUFFIX,vs8.gzct.u3.ucweb.com,REJECT
@@ -15359,7 +15259,6 @@ HOST-SUFFIX,vsnoon.com,REJECT
 HOST-SUFFIX,vstat.v.blog.sohu.com,REJECT
 HOST-SUFFIX,vswswlz.icu,REJECT
 HOST-SUFFIX,vt.bjhdonline.com,REJECT
-HOST-SUFFIX,vta3vy85f.cc,REJECT
 HOST-SUFFIX,vtale.org,REJECT
 HOST-SUFFIX,vtqccm.com,REJECT
 HOST-SUFFIX,vtvnnl.xyz,REJECT
@@ -15755,6 +15654,7 @@ HOST-SUFFIX,wslog.chinanetcenter.com,REJECT
 HOST-SUFFIX,wsnew.cn,REJECT
 HOST-SUFFIX,wsoe.kwiago.com,REJECT
 HOST-SUFFIX,wsp.marketgid.com,REJECT
+HOST-SUFFIX,wspeed.qq.com,REJECT
 HOST-SUFFIX,wss.haoyundmn.com,REJECT
 HOST-SUFFIX,wstztt.com,REJECT
 HOST-SUFFIX,wsyhn.com,REJECT
@@ -16063,7 +15963,6 @@ HOST-SUFFIX,wxb.wxbdfm.com,REJECT
 HOST-SUFFIX,wxcjgg.cn,REJECT
 HOST-SUFFIX,wxddid.cn,REJECT
 HOST-SUFFIX,wxdqgmr.cn,REJECT
-HOST-SUFFIX,wxebdv2te.vip,REJECT
 HOST-SUFFIX,wximg.wxs.qq.com,REJECT
 HOST-SUFFIX,wxl0gfw.icu,REJECT
 HOST-SUFFIX,wxmmh.net,REJECT
@@ -16451,7 +16350,6 @@ HOST-SUFFIX,xul478.com,REJECT
 HOST-SUFFIX,xulizui6.com,REJECT
 HOST-SUFFIX,xunzz198.com,REJECT
 HOST-SUFFIX,xurongwl.com,REJECT
-HOST-SUFFIX,xutmnla.cn,REJECT
 HOST-SUFFIX,xuwfmhh.icu,REJECT
 HOST-SUFFIX,xvadtrack.xingya.com.cn,REJECT
 HOST-SUFFIX,xwbspx.xyz,REJECT
@@ -16625,7 +16523,6 @@ HOST-SUFFIX,yh.zg-zxzx.net,REJECT
 HOST-SUFFIX,yh18h8s.com,REJECT
 HOST-SUFFIX,yh20230625tu.com,REJECT
 HOST-SUFFIX,yhbsk.cn,REJECT
-HOST-SUFFIX,yhfophk.com,REJECT
 HOST-SUFFIX,yhhnjg.com,REJECT
 HOST-SUFFIX,yhjccj.cn,REJECT
 HOST-SUFFIX,yhp4an7.cn,REJECT
@@ -16657,6 +16554,7 @@ HOST-SUFFIX,yin1.zgpingshu.com,REJECT
 HOST-SUFFIX,yingnanyqq.com,REJECT
 HOST-SUFFIX,yingt.fun,REJECT
 HOST-SUFFIX,yingxiao.baidu.com,REJECT
+HOST-SUFFIX,yingxiao.bceapp.com,REJECT
 HOST-SUFFIX,yinhaijuan.com,REJECT
 HOST-SUFFIX,yinmong.com,REJECT
 HOST-SUFFIX,yinooo.com,REJECT
@@ -16753,7 +16651,6 @@ HOST-SUFFIX,youle55.com,REJECT
 HOST-SUFFIX,youmi.net,REJECT
 HOST-SUFFIX,youmsm.com,REJECT
 HOST-SUFFIX,youp05.com,REJECT
-HOST-SUFFIX,youquantao.com,REJECT
 HOST-SUFFIX,yousee.com,REJECT
 HOST-SUFFIX,youtubee.top,REJECT
 HOST-SUFFIX,youxi.baidu.com,REJECT
@@ -17113,7 +17010,6 @@ HOST-SUFFIX,zhiyan.monitor.tencent-cloud.net,REJECT
 HOST-SUFFIX,zhiyuanteam.com,REJECT
 HOST-SUFFIX,zhizhunbao.top,REJECT
 HOST-SUFFIX,zhiziyun.com,REJECT
-HOST-SUFFIX,zhjw2d2he.cc,REJECT
 HOST-SUFFIX,zhongan.io,REJECT
 HOST-SUFFIX,zhongchouyan.com,REJECT
 HOST-SUFFIX,zhongzicili.cc,REJECT
@@ -17174,7 +17070,6 @@ HOST-SUFFIX,zo66.com,REJECT
 HOST-SUFFIX,zonyff.xyz,REJECT
 HOST-SUFFIX,zoomanalytics.co,REJECT
 HOST-SUFFIX,zotcjeig.xyz,REJECT
-HOST-SUFFIX,zouohohnglnzh.xyz,REJECT
 HOST-SUFFIX,zouqiuyyds.com,REJECT
 HOST-SUFFIX,zowralr.cn,REJECT
 HOST-SUFFIX,zp22938576.com,REJECT
