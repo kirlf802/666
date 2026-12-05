@@ -23,25 +23,14 @@ echo "开始下载规则..."
 rules=(
   "https://raw.githubusercontent.com/kirlf802/Who520/main/black.txt" #5460
   "https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt" #大萌主
-  "https://raw.githubusercontent.com/kirlf802/Who520/main/DD-AD.txt"  #DD
+  "https://raw.githubusercontent.com/kirlf802/Who520/main/DD-AD-black.txt"  #DD
   "https://raw.githubusercontent.com/Cats-Team/dns-filter/main/abp.txt" #AdRules DNS Filter
- # "https://raw.hellogithub.com/hosts" #GitHub加速
   "https://raw.githubusercontent.com/qq5460168/dangchu/main/adhosts.txt" #测试hosts
-  "https://raw.githubusercontent.com/qq5460168/dangchu/main/white.txt" #白名单
   "https://raw.githubusercontent.com/qq5460168/Who520/refs/heads/main/Other%20rules/Replenish.txt"#补充
-  "https://raw.githubusercontent.com/mphin/AdGuardHomeRules/main/Blacklist.txt" #mphin
-  "https://gitee.com/zjqz/ad-guard-home-dns/raw/master/black-list" #周木木
-  "https://raw.githubusercontent.com/liwenjie119/adg-rules/master/black.txt" #liwenjie119
-  "https://github.com/entr0pia/fcm-hosts/raw/fcm/fcm-hosts" #FCM Hosts
-  "https://raw.githubusercontent.com/rssvcn/qy-Ads-Rule/main/black.txt" #晴雅
+  "https://raw.githubusercontent.com/Kuroba-Sayuki/FuLing-AdRules/main/MergeRules/QingYaMerge.txt" #晴雅
   "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt" #秋风规则
   "https://raw.githubusercontent.com/2Gardon/SM-Ad-FuckU-hosts/refs/heads/master/SMAdHosts" #下一个ID见
-  #"https://raw.githubusercontent.com/tongxin0520/AdFilterForAdGuard/refs/heads/main/KR_DNS_Filter.txt" #tongxin0520
-  "https://raw.githubusercontent.com/Zisbusy/AdGuardHome-Rules/refs/heads/main/Rules/blacklist.txt" #Zisbusy
-  "https://raw.githubusercontent.com/qq5460168/Who520/refs/heads/main/Other%20rules/SMhosts.txt" #SMhosts
   "https://raw.githubusercontent.com/Kuroba-Sayuki/FuLing-AdRules/Develop/FuLingRules/FuLingBlockList.txt" #茯苓
-  "https://raw.githubusercontent.com/Kuroba-Sayuki/FuLing-AdRules/Develop/FuLingRules/FuLingAllowList.txt" #茯苓白名单
-  "https://raw.githubusercontent.com/kirlf802/Who520/main/dymall-white.txt" #kirlf802
   "" #
 )
 
@@ -53,20 +42,11 @@ rules_names=(
   "DD"
   "AdRules DNS Filter"
   "测试hosts"
-  "白名单(dangchu)"
   "补充(Who520)"
-  "mphin"
-  "周木木"
-  "liwenjie119"
-  "FCM Hosts"
   "晴雅"
   "秋风规则"
   "下一个ID见"
-  "Zisbusy"
-  "SMhosts"
   "茯苓"
-  "茯苓白名单"
-  "kirlf802"
   ""
 )
 
@@ -81,7 +61,7 @@ allow=(
   "https://raw.githubusercontent.com/Zisbusy/AdGuardHome-Rules/refs/heads/main/Rules/whitelist.txt" #Zisbusy
   "https://raw.githubusercontent.com/Kuroba-Sayuki/FuLing-AdRules/Develop/FuLingRules/FuLingAllowList.txt" #茯苓
   "https://raw.githubusercontent.com/urkbio/adguardhomefilter/main/whitelist.txt" #酷安cocieto
-  "https://raw.githubusercontent.com/afwfv/DD-AD/main/rule/DD-AD.txt"#DD
+  "https://raw.githubusercontent.com/kirlf802/Who520/main/DD-AD-white.txt"#DD
   "https://raw.githubusercontent.com/kirlf802/Who520/main/dymall-white.txt" #kirlf802
   ""
 )
