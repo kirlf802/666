@@ -1,7 +1,7 @@
 ! Title: 自用规则
 ! Homepage: https://github.com/kirlf802/666
 ! by: kirlf802
-! Last Updated: 2026-12-05 17:13:46（北京时间）
+! Last Updated: 2026-12-05 17:19:36（北京时间）
 ! Total count: 4418
 ! ==============================================
 ! 📋 规则来源：大萌主
@@ -3403,7 +3403,7 @@
 @@||upgrade.xl9.xunlei.com^$important
 ! ==============================================
 ! 📋 规则来源：茯苓白名单
-! 🔗 原始地址：https://raw.githubusercontent.com/Kuroba-Sayuki/FuLing-AdRules/Develop/FuLingRules/FuLingAllowList.txt
+! 🔗 原始地址：https://raw.githubusercontent.com/Kuroba-Sayuki/FuLing-AdRules/main/FuLingRules/FuLingAllowList.txt
 ! ==============================================
 @@||*-cf.xvideos-cdn.com^
 @@||*-open-sign.byteimg.com^

@@ -1,7 +1,7 @@
 ! Title: 自用规则
 ! Homepage: https://github.com/kirlf802/666
 ! by: kirlf802
-! Last Updated: 2026-12-05 17:13:46（北京时间）
+! Last Updated: 2026-12-05 17:19:36（北京时间）
 ! Total count: 28124
 ! ==============================================
 ! 📋 规则来源：5460
@@ -27565,7 +27565,7 @@ baidu.com###page-copyright.se-page-copyright
 127.0.0.1 tao.ad.cn.sz.ad.tengine.ingress.alibabacorp.com.gds.alibabadns.com
 ! ==============================================
 ! 📋 规则来源：茯苓
-! 🔗 原始地址：https://raw.githubusercontent.com/Kuroba-Sayuki/FuLing-AdRules/Develop/FuLingRules/FuLingBlockList.txt
+! 🔗 原始地址：https://raw.githubusercontent.com/Kuroba-Sayuki/FuLing-AdRules/main/FuLingRules/FuLingBlockList.txt
 ! ==============================================
 /(^|[._\/-])(httpdns|http[_-]dns)([._\/-]|$)/
 /(^|[._\/-])ads?([._\/-]|$)/

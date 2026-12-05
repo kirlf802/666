@@ -2,7 +2,7 @@
 ! Title: 酷安广告规则
 ! Homepage: https://github.com/qq5460168/AD886
 ! by: 酷安@那个谁520
-! Last Updated: 2026-12-05 17:13:46（北京时间）
+! Last Updated: 2026-12-05 17:19:36（北京时间）
 ! Total count: 17186
 
 ! ────────────── 来源汇总 ──────────────
@@ -13377,7 +13377,7 @@
 
 ! ==============================================
 ! 📋 规则来源：茯苓
-! 🔗 原始地址：https://raw.githubusercontent.com/Kuroba-Sayuki/FuLing-AdRules/Develop/FuLingRules/FuLingBlockList.txt
+! 🔗 原始地址：https://raw.githubusercontent.com/Kuroba-Sayuki/FuLing-AdRules/main/FuLingRules/FuLingBlockList.txt
 ! 📊 本区规则：412 条
 ! ==============================================
 ||02539717.com^
