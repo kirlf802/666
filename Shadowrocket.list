@@ -1,9 +1,9 @@
 # Title: Shadowrocket Rules
 # Homepage: https://github.com/qq5460168/AD886
 # by: 酷安@那个谁520
-# Last Updated: 2026-12-05 23:33:46（北京时间）
-# Shadowrocket规则数量: 17189
-! Total count: 17189
+# Last Updated: 2026-12-05 23:37:36（北京时间）
+# Shadowrocket规则数量: 17187
+! Total count: 17187
 DOMAIN-SUFFIX,-normal-lq.zijieapi.com,REJECT
 DOMAIN-SUFFIX,0.r.msn.com,REJECT
 DOMAIN-SUFFIX,000123456789.online,REJECT
@@ -11344,7 +11344,6 @@ DOMAIN-SUFFIX,p2plive-ali.douyucdn.cn,REJECT
 DOMAIN-SUFFIX,p2pmid.baofeng.com,REJECT
 DOMAIN-SUFFIX,p2pupdate.gamedl.qq.com,REJECT
 DOMAIN-SUFFIX,p2pupgrade.gamedl.qq.com,REJECT
-DOMAIN-SUFFIX,p3-ad-sign.byteimg.com,REJECT
 DOMAIN-SUFFIX,p3-ad.adbkwai.com,REJECT
 DOMAIN-SUFFIX,p3-ad.adkwai.com,REJECT
 DOMAIN-SUFFIX,p3-ad.adukwai.com,REJECT
@@ -11378,7 +11377,6 @@ DOMAIN-SUFFIX,p6-be-pack-sign.pglstatp-toutiao.com,REJECT
 DOMAIN-SUFFIX,p6-ecom-qualification-sign.ecombdimg.com,REJECT
 DOMAIN-SUFFIX,p66-ad.adkwai.com,REJECT
 DOMAIN-SUFFIX,p8u.hinet.net,REJECT
-DOMAIN-SUFFIX,p9-ad-sign.byteimg.com,REJECT
 DOMAIN-SUFFIX,p9-be-pack-sign.pglstatp-toutiao.com,REJECT
 DOMAIN-SUFFIX,p9-developer-sign.bytemaimg.com,REJECT
 DOMAIN-SUFFIX,p9-pack.byteimg.com,REJECT

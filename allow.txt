@@ -1,8 +1,8 @@
 ! Title: 自用规则
 ! Homepage: https://github.com/kirlf802/666
 ! by: kirlf802
-! Last Updated: 2026-12-05 23:33:46（北京时间）
-! Total count: 4414
+! Last Updated: 2026-12-05 23:37:36（北京时间）
+! Total count: 4417
 ! ==============================================
 ! 📋 规则来源：大萌主
 ! 🔗 原始地址：https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
@@ -2183,6 +2183,13 @@
 @@||mrn.meituan.net^
 @@||mcc.inf.miui.com^
 @@||static.fengkongcloud.com^
+! ==============================================
+! 📋 规则来源：kirlf802
+! 🔗 原始地址：https://raw.githubusercontent.com/kirlf802/ADRules/main/dymall-white.txt#kirlf802
+! ==============================================
+@@||p3-ad-sign.byteimg.com^
+@@||p9-ad-sign.byteimg.com^
+@@||p26-item.ecombdimg.com^
 ! ==============================================
 ! 📋 规则来源：浅笑
 ! 🔗 原始地址：https://raw.githubusercontent.com/user001235/112/main/white.txt
