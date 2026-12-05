@@ -12,7 +12,7 @@ mkdir -p ./tmp/
 
 # 添加补充规则（建议检查源文件是否存在）
 cp -f ./data/rules/adblock.txt ./tmp/rules01.txt
-cp -f ./data/rules/whitelist.txt ./tmp/allow01.txt
+cp -f ./data/rules/whitelist2.txt ./tmp/allow01.txt
 
 cd tmp
 
