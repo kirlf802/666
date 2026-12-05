@@ -22,15 +22,15 @@ echo "开始下载规则..."
 # 定义下载链接数组（规则和白名单分别处理）
 rules=(
   "https://raw.githubusercontent.com/kirlf802/Who520/main/black.txt" #5460
-  "https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt" #大萌主
   "https://raw.githubusercontent.com/kirlf802/Who520/main/DD-AD-black.txt"  #DD
   "https://raw.githubusercontent.com/Cats-Team/dns-filter/main/abp.txt" #AdRules DNS Filter
-  "https://raw.githubusercontent.com/qq5460168/dangchu/main/adhosts.txt" #测试hosts
   "https://raw.githubusercontent.com/qq5460168/Who520/refs/heads/main/Other%20rules/Replenish.txt"#补充
   "https://raw.githubusercontent.com/Kuroba-Sayuki/FuLing-AdRules/main/MergeRules/QingYaMerge.txt" #晴雅
   "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt" #秋风规则
-  "https://raw.githubusercontent.com/2Gardon/SM-Ad-FuckU-hosts/refs/heads/master/SMAdHosts" #下一个ID见
   "https://raw.githubusercontent.com/Kuroba-Sayuki/FuLing-AdRules/main/FuLingRules/FuLingBlockList.txt" #茯苓
+  "https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt" #大萌主
+  "https://raw.githubusercontent.com/2Gardon/SM-Ad-FuckU-hosts/refs/heads/master/SMAdHosts" #下一个ID见
+  "https://raw.githubusercontent.com/qq5460168/dangchu/main/adhosts.txt" #测试hosts 
   "" #
 )
 
@@ -38,22 +38,21 @@ rules=(
 # 来源名数组必须同步去掉占位，否则错位）
 rules_names=(
   "5460"
-  "大萌主"
   "DD"
   "AdRules DNS Filter"
-  "测试hosts"
   "补充(Who520)"
   "晴雅"
   "秋风规则"
-  "下一个ID见"
   "茯苓"
+  "大萌主"
+  "下一个ID见"
+  "测试hosts" 
   ""
 )
 
 allow=(
   "https://raw.githubusercontent.com/qq5460168/dangchu/main/white.txt"
   "https://raw.githubusercontent.com/mphin/AdGuardHomeRules/main/Allowlist.txt"
- # "https://file-git.trli.club/file-hosts/allow/Domains" #冷漠
   "https://raw.githubusercontent.com/user001235/112/main/white.txt" #浅笑
   "https://raw.githubusercontent.com/jhsvip/ADRuls/main/white.txt" #jhsvip
   "https://raw.githubusercontent.com/liwenjie119/adg-rules/master/white.txt" #liwenjie119
