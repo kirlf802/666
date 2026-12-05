@@ -61,6 +61,7 @@ allow=(
   "https://raw.githubusercontent.com/Kuroba-Sayuki/FuLing-AdRules/main/FuLingRules/FuLingAllowList.txt" #茯苓
   "https://raw.githubusercontent.com/urkbio/adguardhomefilter/main/whitelist.txt" #酷安cocieto
   "https://raw.githubusercontent.com/kirlf802/ADRules/main/DD-AD-white.txt"#DD
+  "https://raw.githubusercontent.com/kirlf802/ADRules/main/dymall-white.txt"#kirlf802
   ""
 )
 
@@ -76,6 +77,7 @@ allow_names=(
   "茯苓白名单"
   "酷安cocieto"
   "DD"
+  "kirlf802"
   ""
 )
 
