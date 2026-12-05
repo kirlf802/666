@@ -1,9 +1,9 @@
 # Title: Quantumult X Rules
 # Homepage: https://github.com/qq5460168/AD886
 # by: 酷安@那个谁520
-# Last Updated: 2026-12-05 23:32:30（北京时间）
-# Quantumult X规则数量: 17188
-# Total count: 17188
+# Last Updated: 2026-12-05 23:33:46（北京时间）
+# Quantumult X规则数量: 17189
+# Total count: 17189
 HOST-SUFFIX,-normal-lq.zijieapi.com,REJECT
 HOST-SUFFIX,0.r.msn.com,REJECT
 HOST-SUFFIX,000123456789.online,REJECT
@@ -5113,6 +5113,7 @@ HOST-SUFFIX,diediao.com,REJECT
 HOST-SUFFIX,dieka888.com,REJECT
 HOST-SUFFIX,difnxm.cn,REJECT
 HOST-SUFFIX,dig-cfg.wtzw.com,REJECT
+HOST-SUFFIX,dig.bdurl.net,REJECT
 HOST-SUFFIX,dig.qbao.com,REJECT
 HOST-SUFFIX,digdug.divxnetworks.com,REJECT
 HOST-SUFFIX,dikematou.com,REJECT

@@ -1,7 +1,7 @@
 # AdClose 专用广告规则
-# 生成时间: 2026-12-05 23:32:30（北京时间）
+# 生成时间: 2026-12-05 23:33:46（北京时间）
 # 格式：domain, <域名>
-# Total count: 17188
+# Total count: 17189
 domain, -normal-lq.zijieapi.com
 domain, 0.r.msn.com
 domain, 000123456789.online
@@ -5111,6 +5111,7 @@ domain, diediao.com
 domain, dieka888.com
 domain, difnxm.cn
 domain, dig-cfg.wtzw.com
+domain, dig.bdurl.net
 domain, dig.qbao.com
 domain, digdug.divxnetworks.com
 domain, dikematou.com
