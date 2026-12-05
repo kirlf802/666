@@ -21,8 +21,8 @@ echo "开始下载规则..."
 
 # 定义下载链接数组（规则和白名单分别处理）
 rules=(
-  "https://raw.githubusercontent.com/kirlf802/Who520/main/black.txt" #5460
-  "https://raw.githubusercontent.com/kirlf802/Who520/main/DD-AD-black.txt"  #DD
+  "https://raw.githubusercontent.com/kirlf802/ADRules/main/black.txt" #5460
+  "https://raw.githubusercontent.com/kirlf802/ADRules/main/DD-AD-black.txt"  #DD
   "https://raw.githubusercontent.com/Cats-Team/dns-filter/main/abp.txt" #AdRules DNS Filter
   "https://raw.githubusercontent.com/qq5460168/Who520/refs/heads/main/Other%20rules/Replenish.txt"#补充
   "https://raw.githubusercontent.com/Kuroba-Sayuki/FuLing-AdRules/main/MergeRules/QingYaMerge.txt" #晴雅
@@ -51,7 +51,7 @@ rules_names=(
 )
 
 allow=(
-  "https://raw.githubusercontent.com/qq5460168/dangchu/main/white.txt"
+  "https://raw.githubusercontent.com/kirlf802/ADRules/main/white2.txt"
   "https://raw.githubusercontent.com/mphin/AdGuardHomeRules/main/Allowlist.txt"
   "https://raw.githubusercontent.com/user001235/112/main/white.txt" #浅笑
   "https://raw.githubusercontent.com/jhsvip/ADRuls/main/white.txt" #jhsvip
@@ -60,14 +60,13 @@ allow=(
   "https://raw.githubusercontent.com/Zisbusy/AdGuardHome-Rules/refs/heads/main/Rules/whitelist.txt" #Zisbusy
   "https://raw.githubusercontent.com/Kuroba-Sayuki/FuLing-AdRules/main/FuLingRules/FuLingAllowList.txt" #茯苓
   "https://raw.githubusercontent.com/urkbio/adguardhomefilter/main/whitelist.txt" #酷安cocieto
-  "https://raw.githubusercontent.com/kirlf802/Who520/main/DD-AD-white.txt"#DD
-  "https://raw.githubusercontent.com/kirlf802/Who520/main/dymall-white.txt" #kirlf802
+  "https://raw.githubusercontent.com/kirlf802/ADRules/main/DD-AD-white.txt"#DD
   ""
 )
 
 # 来源名数组：与 allow[] 按下标严格对齐（同上）
 allow_names=(
-  "dangchu白名单"
+  "kirlf802白名单"
   "mphin白名单"
   "浅笑"
   "jhsvip"
@@ -77,7 +76,6 @@ allow_names=(
   "茯苓白名单"
   "酷安cocieto"
   "DD"
-  "kirlf802"
   ""
 )
 
