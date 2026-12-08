@@ -1,7 +1,7 @@
 ! Title: 自用规则
 ! Homepage: https://github.com/kirlf802/666
 ! by: kirlf802
-! Last Updated: 2026-12-08 08:51:59（北京时间）
+! Last Updated: 2026-12-08 09:20:01（北京时间）
 ! Total count: 28124
 ! ==============================================
 ! 📋 规则来源：5460
