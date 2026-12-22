@@ -1,7 +1,7 @@
 ! Title: 自用规则
 ! Homepage: https://github.com/kirlf802/666
 ! by: kirlf802
-! Last Updated: 2026-12-22 20:36:01（北京时间）
+! Last Updated: 2026-12-22 20:47:58（北京时间）
 ! Total count: 4617
 ! ==============================================
 ! 📋 规则来源：大萌主
@@ -3258,7 +3258,7 @@
 @@||zmde.yijoys.com^
 @@||zodgame.xyz^
 ! ==============================================
-! 📋 规则来源：本地补充(data/rules/whitelist.txt)
+! 📋 规则来源：本地补充(data/rules/whitelist2.txt)
 ! 🔗 原始地址：本地文件
 ! ==============================================
 @@||xn--osvr71goa.com^
