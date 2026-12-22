@@ -1,8 +1,8 @@
 # 纯域名白名单
 # 来源: ../allow.txt
-# 生成时间: 2026-12-22 20:47:58（北京时间）
-# Total count: 3320
-# 总域名数: 3320
+# 生成时间: 2026-12-22 21:17:04（北京时间）
+# Total count: 3322
+# 总域名数: 3322
 # 项目主页: https://github.com/qq5460168/666
 
 000714.xyz
@@ -1183,6 +1183,7 @@ h5offline.zhuanzhuan.com
 h5s.kuwo.cn
 h5static.cc.163.com
 h5static.kuwo.cn
+h5vv6.video.qq.com
 haaranalyse.bankofhair.de
 hairanalysis.bankofhair.eu
 hanime1.me
@@ -1788,6 +1789,7 @@ mirrors.huaweicloud.com
 missav.ai
 missav.live
 missav.ws
+mistat.xiaomi.com
 mit.deutsche-bank.de
 mit.deutschebank.be
 mit.dslbank.de

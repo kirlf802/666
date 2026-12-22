@@ -1,8 +1,8 @@
 ! Title: 自用规则
 ! Homepage: https://github.com/kirlf802/666
 ! by: kirlf802
-! Last Updated: 2026-12-22 20:47:58（北京时间）
-! Total count: 4617
+! Last Updated: 2026-12-22 21:17:04（北京时间）
+! Total count: 4622
 ! ==============================================
 ! 📋 规则来源：大萌主
 ! 🔗 原始地址：https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
@@ -3258,6 +3258,17 @@
 @@||zmde.yijoys.com^
 @@||zodgame.xyz^
 ! ==============================================
+! 📋 规则来源：10007规则
+! 🔗 原始地址：https://raw.githubusercontent.com/lingeringsound/10007_auto/master/adb.txt
+! ==============================================
+@@||ulog*.*.com^$important
+@@||toblog.ctobsnssdk.com^$important
+@@||mmstat.com^$important
+@@||sdkconfig.ad.xiaomi.com^$important
+@@||p*-ppx.byteimg.com^
+@@||mistat.xiaomi.com^
+@@||h5vv6.video.qq.com^
+! ==============================================
 ! 📋 规则来源：本地补充(data/rules/whitelist2.txt)
 ! 🔗 原始地址：本地文件
 ! ==============================================
@@ -3455,7 +3466,6 @@
 @@||*-sign.douyinpic.com^$important
 @@||smzdm.com^$important
 @@||youku.com^$important
-@@||mmstat.com^$important
 @@||zijieapi.com^$important
 @@||qpic.cn^$important
 @@||qq.com.cn^$important
@@ -3819,7 +3829,6 @@
 @@||mon.snssdk.com^$important
 @@||log.snssdk.com^$important
 @@||i.snssdk.com^$important
-@@||toblog.ctobsnssdk.com^$important
 @@||tobapplog.ctobsnssdk.com^$important
 @@||mssdk.volces.com^$important
 @@||openmonitor.alipay-eco.com^$important
