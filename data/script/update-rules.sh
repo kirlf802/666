@@ -35,7 +35,6 @@ rules=(
   "https://raw.githubusercontent.com/qq5460168/Who520/refs/heads/main/Other%20rules/SMhosts.txt" #SMhosts
   "https://raw.githubusercontent.com/qq5460168/dangchu/main/white.txt" #白名单
   "https://raw.githubusercontent.com/Kuroba-Sayuki/FuLing-AdRules/Develop/FuLingRules/FuLingAllowList.txt" #茯苓白名单
-  "https://raw.githubusercontent.com/lingeringsound/10007_auto/master/adb.txt" #10007规则
   "" #
 )
 
@@ -56,7 +55,6 @@ rules_names=(
   "SMhosts"
   "白名单(dangchu)"
   "茯苓白名单"
-  "10007规则"
   ""
 )
 
