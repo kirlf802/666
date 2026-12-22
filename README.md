@@ -28,13 +28,6 @@
 DNS拦截规则数量: 17187 
 白名单规则数量: 4417 
 Hosts规则数量: 17187 
-Quantumult X规则数量: 17187 
-Clash规则数量: 17187 
-Clash Meta规则数量: 17187 
-Shadowrocket规则数量: 17187 
-Singbox规则数量: 17187 
-Invizible Pro规则数量:  
-AdClose规则数量:  
 ```
 
 <details open>
@@ -46,13 +39,7 @@ AdClose规则数量:
 | AdGuard通用白名单       | 允许误拦截的正常域名           | [white.txt](https://raw.githubusercontent.com/kirlf802/666/refs/heads/master/allow.txt)     |
 | DNS 规则         | AdGuard Home/支持 DNS 的工具   | [dnslist.txt](https://raw.githubusercontent.com/kirlf802/666/master/dns.txt)   |
 | Hosts 规则       | 系统 Hosts 文件专用            | [hosts.txt](https://raw.githubusercontent.com/kirlf802/666/master/hosts.txt)       |
-| Clash 规则       | Clash Premium 配置             | [Clash.yaml](https://raw.githubusercontent.com/kirlf802/666/master/clash.yaml) |
-| Clash Meta 规则  | Clash Meta/Mihomo 配置         | [clash_meta.yaml](https://raw.githubusercontent.com/kirlf802/666/master/clash_meta.yaml) |
-| Quantumult X     | Quantumult X 配置              | [qx.list](https://raw.githubusercontent.com/kirlf802/666/master/qx.list)           |
-| SingBox          | SingBox 配置                   | [singbox.srs](https://raw.githubusercontent.com/kirlf802/666/master/singbox.srs)   |
-| Shadowrocket     | Shadowrocket 配置              | [Shadowrocket.list](https://raw.githubusercontent.com/kirlf802/666/master/Shadowrocket.list) |
-| Invizible Pro    | Invizible Pro 配置             | [invizible.txt](https://raw.githubusercontent.com/kirlf802/666/master/invizible.txt) |
-| AdClose          | AdClose 配置                   | [AdClose.txt](https://raw.githubusercontent.com/kirlf802/666/master/AdClose.txt)   |
+
 
 
 ## 规则列表（含加速与备用下载）
@@ -72,15 +59,6 @@ AdClose规则数量:
 - Hosts 规则  
   - [Hosts（GitHub）](https://raw.githubusercontent.com/kirlf802/666/master/hosts.txt)
   - [Hosts（国内加速）](https://ghproxy.net/https://raw.githubusercontent.com/kirlf802/666/master/hosts.txt)
-- 专用客户端规则  
-  - [Quantumult X（qx.list）](https://raw.githubusercontent.com/kirlf802/666/master/qx.list)
-  - [Shadowrocket（Shadowrocket.list）](https://raw.githubusercontent.com/kirlf802/666/master/Shadowrocket.list)
-  - [AdClose（AdClose.txt）](https://raw.githubusercontent.com/kirlf802/666/master/AdClose.txt)
-  - [Singbox SRS（singbox.srs）](https://raw.githubusercontent.com/kirlf802/666/master/singbox.srs)
-  - [Singbox JSON（Singbox.json）](https://raw.githubusercontent.com/kirlf802/666/master/Singbox.json)
-  - [Invizible Pro（invizible.txt）](https://raw.githubusercontent.com/kirlf802/666/master/invizible.txt)
-  - [Clash（clash.yaml）](https://raw.githubusercontent.com/kirlf802/666/master/clash.yaml)
-  - [Clash Meta（clash_meta.yaml）](https://raw.githubusercontent.com/kirlf802/666/master/clash_meta.yaml)
 
 </details>
 
