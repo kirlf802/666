@@ -1,8 +1,3 @@
-! Title: 自用规则
-! Homepage: https://github.com/kirlf802/666
-! by: kirlf802
-! Last Updated: 2026-12-22 18:50:09（北京时间）
-! Total count: 4417
 ! ==============================================
 ! 📋 规则来源：大萌主
 ! 🔗 原始地址：https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
