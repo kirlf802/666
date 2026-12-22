@@ -128,7 +128,7 @@ for i in "${!allow[@]}"; do
   [ -z "$url" ] && continue
   write_source_header "allow${i}.txt" "${allow_names[$i]}" "$url"
 done
-write_source_header "allow01.txt" "本地补充(data/rules/whitelist.txt)" "本地文件"
+write_source_header "allow01.txt" "本地补充(data/rules/whitelist2.txt)" "本地文件"
 
 # ==============================================
 # 生成来源索引清单（文件名<TAB>来源名<TAB>原始URL），
@@ -147,7 +147,7 @@ for i in "${!allow[@]}"; do
   [ -z "$url" ] && continue
   printf 'allow%s.txt\t%s\t%s\n' "$i" "${allow_names[$i]}" "$url" >> src_index
 done
-printf 'allow01.txt\t本地补充(data/rules/whitelist.txt)\t本地文件\n' >> src_index
+printf 'allow01.txt\t本地补充(data/rules/whitelist2.txt)\t本地文件\n' >> src_index
 
 # 为下载的每个文件添加空行结束（防止因末尾无换行导致处理错误）
 for f in $(ls *.txt | sort -u); do
