@@ -49,16 +49,16 @@ Hosts规则数量: 17187
 
 - 广告拦截规则  
   - [规则（GitHub）](https://raw.githubusercontent.com/kirlf802/666/master/rules.txt)
-  - [规则（国内加速）](https://ghproxy.net/https://raw.githubusercontent.com/kirlf802/666/master/rules.txt)
+  - [规则（国内加速）](https://cdn.jsdelivr.net/gh/kirlf802/666@master/rules.txt)
 - DNS 拦截规则  
   - [DNS 规则（GitHub）](https://raw.githubusercontent.com/kirlf802/666/master/dns.txt)
-  - [DNS 规则（国内加速）](https://ghp.ci/https://raw.githubusercontent.com/kirlf802/666/master/dns.txt)
+  - [DNS 规则（国内加速）](https://cdn.jsdelivr.net/gh/kirlf802/666@master/dns.txt)
 - 白名单  
   - [白名单（GitHub）](https://raw.githubusercontent.com/kirlf802/666/master/allow.txt)
-  - [白名单（国内加速）](https://ghp.ci/https://raw.githubusercontent.com/kirlf802/666/master/allow.txt)
+  - [白名单（国内加速）](https://cdn.jsdelivr.net/gh/kirlf802/666@master/allow.txt)
 - Hosts 规则  
   - [Hosts（GitHub）](https://raw.githubusercontent.com/kirlf802/666/master/hosts.txt)
-  - [Hosts（国内加速）](https://ghproxy.net/https://raw.githubusercontent.com/kirlf802/666/master/hosts.txt)
+  - [Hosts（国内加速）](https://cdn.jsdelivr.net/gh/kirlf802/666@master/hosts.txt)
 
 </details>
 
