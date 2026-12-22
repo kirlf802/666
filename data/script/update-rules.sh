@@ -22,15 +22,19 @@ echo "开始下载规则..."
 # 定义下载链接数组（规则和白名单分别处理）
 rules=(
   "https://raw.githubusercontent.com/kirlf802/ADRules/main/black.txt" #5460
+  "https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt" #大萌主
   "https://raw.githubusercontent.com/kirlf802/ADRules/main/DD-AD-black.txt"  #DD
   "https://raw.githubusercontent.com/Cats-Team/dns-filter/main/abp.txt" #AdRules DNS Filter
   "https://raw.githubusercontent.com/qq5460168/Who520/refs/heads/main/Other%20rules/Replenish.txt"#补充
   "https://raw.githubusercontent.com/Kuroba-Sayuki/FuLing-AdRules/main/MergeRules/QingYaMerge.txt" #晴雅
   "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt" #秋风规则
   "https://raw.githubusercontent.com/Kuroba-Sayuki/FuLing-AdRules/main/FuLingRules/FuLingBlockList.txt" #茯苓
-  "https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt" #大萌主
+  "https://raw.githubusercontent.com/kirlf802/ADRules/main/black-list-zmm.txt" #周木木
+  "https://raw.githubusercontent.com/qq5460168/dangchu/main/adhosts.txt" #测试hosts
   "https://raw.githubusercontent.com/2Gardon/SM-Ad-FuckU-hosts/refs/heads/master/SMAdHosts" #下一个ID见
-  "https://raw.githubusercontent.com/qq5460168/dangchu/main/adhosts.txt" #测试hosts 
+  "https://raw.githubusercontent.com/qq5460168/Who520/refs/heads/main/Other%20rules/SMhosts.txt" #SMhosts
+  "https://raw.githubusercontent.com/qq5460168/dangchu/main/white.txt" #白名单
+  "https://raw.githubusercontent.com/Kuroba-Sayuki/FuLing-AdRules/Develop/FuLingRules/FuLingAllowList.txt" #茯苓白名单 
   "" #
 )
 
@@ -38,27 +42,31 @@ rules=(
 # 来源名数组必须同步去掉占位，否则错位）
 rules_names=(
   "5460"
+  "大萌主"
   "DD"
   "AdRules DNS Filter"
   "补充(Who520)"
   "晴雅"
   "秋风规则"
   "茯苓"
-  "大萌主"
+  "周木木"
+  "测试hosts"
   "下一个ID见"
-  "测试hosts" 
+  "SMhosts"
+  "白名单(dangchu)"
+  "茯苓白名单"
   ""
 )
 
 allow=(
-  "https://raw.githubusercontent.com/kirlf802/ADRules/main/white2.txt"
-  "https://raw.githubusercontent.com/mphin/AdGuardHomeRules/main/Allowlist.txt"
+  "https://raw.githubusercontent.com/qq5460168/dangchu/main/white.txt" #dangchu白名单
+  "https://raw.githubusercontent.com/mphin/AdGuardHomeRules/main/Allowlist.txt" #mphin白名单
   "https://raw.githubusercontent.com/user001235/112/main/white.txt" #浅笑
   "https://raw.githubusercontent.com/jhsvip/ADRuls/main/white.txt" #jhsvip
-  "https://raw.githubusercontent.com/liwenjie119/adg-rules/master/white.txt" #liwenjie119
+  "https://raw.githubusercontent.com/liwenjie119/adg-rules/master/white.txt" #liwenjie119白名单
   "https://raw.githubusercontent.com/miaoermua/AdguardFilter/main/whitelist.txt" #喵二白名单
-  "https://raw.githubusercontent.com/Zisbusy/AdGuardHome-Rules/refs/heads/main/Rules/whitelist.txt" #Zisbusy
-  "https://raw.githubusercontent.com/Kuroba-Sayuki/FuLing-AdRules/main/FuLingRules/FuLingAllowList.txt" #茯苓
+  "https://raw.githubusercontent.com/Zisbusy/AdGuardHome-Rules/refs/heads/main/Rules/whitelist.txt" #Zisbusy白名单
+  "https://raw.githubusercontent.com/Kuroba-Sayuki/FuLing-AdRules/main/FuLingRules/FuLingAllowList.txt" #茯苓白名单
   "https://raw.githubusercontent.com/urkbio/adguardhomefilter/main/whitelist.txt" #酷安cocieto
   "https://raw.githubusercontent.com/kirlf802/ADRules/main/DD-AD-white.txt"#DD
   "https://raw.githubusercontent.com/kirlf802/ADRules/main/dymall-white.txt"#kirlf802
@@ -67,7 +75,7 @@ allow=(
 
 # 来源名数组：与 allow[] 按下标严格对齐（同上）
 allow_names=(
-  "kirlf802白名单"
+  "dangchu白名单"
   "mphin白名单"
   "浅笑"
   "jhsvip"
