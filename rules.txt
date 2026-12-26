@@ -1,8 +1,8 @@
 ! Title: 自用规则
 ! Homepage: https://github.com/kirlf802/666
 ! by: kirlf802
-! Last Updated: 2026-12-26 12:45:17（北京时间）
-! Total count: 31801
+! Last Updated: 2026-12-27 01:23:20（北京时间）
+! Total count: 31806
 ! ==============================================
 ! 📋 规则来源：5460
 ! 🔗 原始地址：https://raw.githubusercontent.com/kirlf802/ADRules/main/black.txt
@@ -26104,6 +26104,7 @@ baidu.com###page-copyright.se-page-copyright
 ||ad-splash-tracking.hktvmall.com^
 ||ad-splash.hktvmall.com^
 ||ad.maoyan.com^
+||ad.nbxskeji.com^
 ||ad.richmob.cn^
 ||ad.shenshiads.com^
 ||ad.v3mh.com^
@@ -26273,6 +26274,7 @@ baidu.com###page-copyright.se-page-copyright
 ||safebrowsing.urlsec.qq.com^
 ||scs.openspeech.cn^
 ||sdk-ab-config.qquanquan.com^
+||sdk-adx.shanghailingye.cn^
 ||sdk.ad.smaato.net^
 ||sdk.aqyad.com^
 ||sdk.cferw.com^
@@ -26280,6 +26282,7 @@ baidu.com###page-copyright.se-page-copyright
 ||sdkapi.cloooud.com^
 ||sdkauth.hpplay.cn^
 ||sdkconfig.play.aiseet.atianqi.com^
+||sdkg.fancyapi.com^
 ||sentry.music.163.com^
 ||service.changhong.upgrade2.huan.tv^
 ||service.vmos.cn^
@@ -26290,6 +26293,7 @@ baidu.com###page-copyright.se-page-copyright
 ||sms.ads.oppomobile.com^
 ||ssp.cloooud.com^
 ||static-s.iqiyi.com^
+||static.fancyapi.com^
 ||statichf.shihuocdn.cn^
 ||syh.zybang.com^
 ||t.applovin.com^
@@ -26307,6 +26311,7 @@ baidu.com###page-copyright.se-page-copyright
 ||trace.aqyad.com^
 ||tracelog-debug.qquanquan.com^
 ||tracker-prd.aldi.com.cn^
+||tstatic.66mobi.com^
 ||tvapp.hpplay.cn^
 ||tvuser-ch.cedock.com^
 ||uedas.qidian.com^
