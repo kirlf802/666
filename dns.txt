@@ -2,8 +2,8 @@
 ! Title: 酷安广告规则
 ! Homepage: https://github.com/qq5460168/AD886
 ! by: 酷安@那个谁520
-! Last Updated: 2026-12-28 12:56:08（北京时间）
-! Total count: 17590
+! Last Updated: 2026-12-29 06:00:24（北京时间）
+! Total count: 17603
 
 ! ────────────── 来源汇总 ──────────────
 !      8097 条  补充(Who520)
@@ -11,7 +11,7 @@
 !      2173 条  本地补充(data/rules/adblock.txt)
 !      3056 条  5460
 !       412 条  茯苓
-!       232 条  秋风规则
+!       245 条  秋风规则
 !        91 条  晴雅
 !        55 条  周木木
 !       294 条  AdRules DNS Filter
@@ -16788,7 +16788,7 @@
 ! ==============================================
 ! 📋 规则来源：秋风规则
 ! 🔗 原始地址：https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! 📊 本区规则：232 条
+! 📊 本区规则：245 条
 ! ==============================================
 ||1500020991.vodplayer.wxamedia.com^
 ||1500022744.vodplayer.wxamedia.com^
@@ -16840,6 +16840,7 @@
 ||alltbcsp2p.baidu.com^
 ||analytics.adjust.cn^
 ||analytics.rayjump.com^
+||analytics.us.tiktok.com^
 ||ap.dongdianqiu.com^
 ||api-ad-data.kajicam.com^
 ||api-ad.kajicam.com^
@@ -16854,6 +16855,7 @@
 ||bid.shanghailingye.cn^
 ||bj.ad.track.66mobi.com^
 ||boost-cmp.hismarttv.com^
+||brandvideo.biz.weibo.com^
 ||browsercfg-drcn.cloud.dbankcloud.cn^
 ||c.kuaiduizuoye.com^
 ||catalog.fjwhcbsh.com^
@@ -16862,6 +16864,7 @@
 ||cdn-plugin-sync-upgrade-juui.hismarttv.com^
 ||cdn.chinaliftoff-creatives.io^
 ||cdn.hpplay.com.cn^
+||cheka.biz.weibo.com^
 ||click.chinaliftoff.io^
 ||click4.chinaliftoff.io^
 ||client-upload.cn-shanghai.log.aliyuncs.com^
@@ -16884,6 +16887,7 @@
 ||errnewlogos.umeng.com^
 ||event.tradplusad.com^
 ||eventv1.leidong.rayenergytech.com^
+||ex.m.jd.com^
 ||g-adnet.hiaiabc.com^
 ||g-staic.ganjingworld.com^
 ||game.loveota.com^
@@ -16948,6 +16952,8 @@
 ||pica-ad-api.diwodiwo.xyz^
 ||pin.hpplay.cn^
 ||pixon.ads-pixiv.net^
+||preload-click.uve.weibo.com^
+||preload-impression.uve.weibo.com^
 ||prod-mediate-events.applovin.com^
 ||prom-sdkv2.jysper.net^
 ||qmlog.baertt.com^
@@ -16974,13 +16980,19 @@
 ||sdk.aqyad.com^
 ||sdk.cferw.com^
 ||sdk.hzzfcm.com^
+||sdkaction.biz.weibo.com^
 ||sdkapi.cloooud.com^
 ||sdkauth.hpplay.cn^
+||sdkclick.biz.weibo.com^
+||sdkclick.uve.weibo.com^
 ||sdkconfig.play.aiseet.atianqi.com^
 ||sdkg.fancyapi.com^
+||sdkmonitor.biz.weibo.com^
+||seeds-sina.xycdn.com^
 ||sentry.music.163.com^
 ||service.changhong.upgrade2.huan.tv^
 ||service.vmos.cn^
+||sh.jd.com^
 ||shihuo-new.log.shihuocdn.cn^
 ||shihuo.log.shihuocdn.cn^
 ||sms.ads.oppomobile.com^
@@ -17013,6 +17025,7 @@
 ||upgrade-update.hismarttv.com^
 ||v2-api-channel-launcher.hismarttv.com^
 ||vipauth.hpplay.cn^
+||vs.biz.weibo.com^
 ||wildcard.moatads.com.edgekey.net^
 ||wv.inner-active.mobi^
 ||xadsmartget.adgain.cn^

@@ -1,8 +1,8 @@
 ! Title: 自用规则
 ! Homepage: https://github.com/kirlf802/666
 ! by: kirlf802
-! Last Updated: 2026-12-28 12:56:08（北京时间）
-! Total count: 31806
+! Last Updated: 2026-12-29 06:00:25（北京时间）
+! Total count: 31820
 ! ==============================================
 ! 📋 规则来源：5460
 ! 🔗 原始地址：https://raw.githubusercontent.com/kirlf802/ADRules/main/black.txt
@@ -26143,6 +26143,7 @@ baidu.com###page-copyright.se-page-copyright
 ||alltbcsp2p.baidu.com^
 ||analytics.adjust.cn^
 ||analytics.rayjump.com^
+||analytics.us.tiktok.com^
 ||ap.dongdianqiu.com^
 ||api-ad-data.kajicam.com^
 ||api-ad.kajicam.com^
@@ -26157,6 +26158,7 @@ baidu.com###page-copyright.se-page-copyright
 ||bid.shanghailingye.cn^
 ||bj.ad.track.66mobi.com^
 ||boost-cmp.hismarttv.com^
+||brandvideo.biz.weibo.com^
 ||browser.events.data.msn.com^
 ||browsercfg-drcn.cloud.dbankcloud.cn^
 ||c.kuaiduizuoye.com^
@@ -26167,6 +26169,7 @@ baidu.com###page-copyright.se-page-copyright
 ||cdn.chinaliftoff-creatives.io^
 ||cdn.hpplay.com.cn^
 ||cdn.ynuf.aliapp.org^
+||cheka.biz.weibo.com^
 ||click.chinaliftoff.io^
 ||click4.chinaliftoff.io^
 ||client-upload.cn-shanghai.log.aliyuncs.com^
@@ -26188,6 +26191,7 @@ baidu.com###page-copyright.se-page-copyright
 ||errnewlogos.umeng.com^
 ||event.tradplusad.com^
 ||eventv1.leidong.rayenergytech.com^
+||ex.m.jd.com^
 ||g-adnet.hiaiabc.com^
 ||g-staic.ganjingworld.com^
 ||game.loveota.com^
@@ -26253,6 +26257,8 @@ baidu.com###page-copyright.se-page-copyright
 ||pica-ad-api.diwodiwo.xyz^
 ||pin.hpplay.cn^
 ||pixon.ads-pixiv.net^
+||preload-click.uve.weibo.com^
+||preload-impression.uve.weibo.com^
 ||prod-mediate-events.applovin.com^
 ||prom-sdkv2.jysper.net^
 ||qmlog.baertt.com^
@@ -26279,13 +26285,19 @@ baidu.com###page-copyright.se-page-copyright
 ||sdk.aqyad.com^
 ||sdk.cferw.com^
 ||sdk.hzzfcm.com^
+||sdkaction.biz.weibo.com^
 ||sdkapi.cloooud.com^
 ||sdkauth.hpplay.cn^
+||sdkclick.biz.weibo.com^
+||sdkclick.uve.weibo.com^
 ||sdkconfig.play.aiseet.atianqi.com^
 ||sdkg.fancyapi.com^
+||sdkmonitor.biz.weibo.com^
+||seeds-sina.xycdn.com^
 ||sentry.music.163.com^
 ||service.changhong.upgrade2.huan.tv^
 ||service.vmos.cn^
+||sh.jd.com^
 ||shihuo-new.log.shihuocdn.cn^
 ||shihuo.log.shihuocdn.cn^
 ||shouji.sogou.com^
@@ -26324,6 +26336,8 @@ baidu.com###page-copyright.se-page-copyright
 ||v.110route.cn^
 ||v2-api-channel-launcher.hismarttv.com^
 ||vipauth.hpplay.cn^
+||vs.biz.weibo.com^
+||wbapp.mobile.sina.cn^
 ||wildcard.moatads.com.edgekey.net^
 ||wv.inner-active.mobi^
 ||xadsmartget.adgain.cn^
