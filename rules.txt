@@ -1,8 +1,8 @@
 ! Title: 自用规则
 ! Homepage: https://github.com/kirlf802/666
 ! by: kirlf802
-! Last Updated: 2026-12-30 03:39:46（北京时间）
-! Total count: 31820
+! Last Updated: 2026-12-30 13:05:31（北京时间）
+! Total count: 31821
 ! ==============================================
 ! 📋 规则来源：5460
 ! 🔗 原始地址：https://raw.githubusercontent.com/kirlf802/ADRules/main/black.txt
@@ -8894,6 +8894,7 @@ play.google.com#@#a[href^="intent://"]
 baidu.com##.detail-banner-new
 baidu.com###page-copyright.se-page-copyright
 120ask.com##IFRAME[width='400']
+ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; right: 0px; z-index: 99; background-color: rgb(204, 68, 68); color: rgb(255, 255, 255);']
 118pan.com##.card.mt-2:nth-child(2)
 5dm.app##[src*="sinaimg.cn"]
 52movieba.com,acglala.me,acglala.net,awaker.cn,bimiacg4.net,bimiacg5.net,ccav1.com,cdsoso.me,cgown.com,cn163.net,comicat.org,cosersuki.org,dzbhdm.net,epinv.com,eroacg.com,galacg.me,gmgard.com,haochi123.com,hexieshe.cn,hexieshe.com,hexieshe.xyz,hggard.com,hmghmg.com,hmoe11.net,idanmu.ee,ifenpaidy.com,jitapu.com,jitashe.org,jiyingw.vip,kelatv.com,kisssub.org,languang.co,llss.bz,mtrend.cn,mydrivers.com,mzh.ren,nxing.cn,oyksoft.com,souxue8.com,speedtest.cn,tingroom.com,whsir.com,xxshe.info,xxshe.xyz##a[href*=".taobao.com"]
