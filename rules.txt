@@ -1,8 +1,8 @@
 ! Title: 自用规则
 ! Homepage: https://github.com/kirlf802/666
 ! by: kirlf802
-! Last Updated: 2026-12-30 13:05:31（北京时间）
-! Total count: 31821
+! Last Updated: 2026-12-31 03:05:19（北京时间）
+! Total count: 31831
 ! ==============================================
 ! 📋 规则来源：5460
 ! 🔗 原始地址：https://raw.githubusercontent.com/kirlf802/ADRules/main/black.txt
@@ -26158,6 +26158,7 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||bdcdncnc.inter.71edge.com^
 ||bid.shanghailingye.cn^
 ||bj.ad.track.66mobi.com^
+||bjuser.jpush.cn^
 ||boost-cmp.hismarttv.com^
 ||brandvideo.biz.weibo.com^
 ||browser.events.data.msn.com^
@@ -26170,6 +26171,8 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||cdn.chinaliftoff-creatives.io^
 ||cdn.hpplay.com.cn^
 ||cdn.ynuf.aliapp.org^
+||ce3e75d5-ipv6.jpush.cn^
+||ce3e75d5.jpush.cn^
 ||cheka.biz.weibo.com^
 ||click.chinaliftoff.io^
 ||click4.chinaliftoff.io^
@@ -26177,6 +26180,7 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||cnlogs.umengcloud.com^
 ||commercial.shouji.360.cn^
 ||config.chsmarttv.com^
+||config.jpush.cn^
 ||d.applovin.com^
 ||d.applvn.com^
 ||da.statisticslinks.com^
@@ -26304,10 +26308,14 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||shouji.sogou.com^
 ||sl.hpplay.cn^
 ||sms.ads.oppomobile.com^
+||ssp-sdk-api.jiguang.cn^
+||ssp-sdk-status.jiguang.cn^
 ||ssp.cloooud.com^
 ||static-s.iqiyi.com^
 ||static.fancyapi.com^
 ||statichf.shihuocdn.cn^
+||stats-ipv6.jpush.cn^
+||stats.jpush.cn^
 ||syh.zybang.com^
 ||t.applovin.com^
 ||t.l.qq.com^
@@ -26324,6 +26332,7 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||trace.aqyad.com^
 ||tracelog-debug.qquanquan.com^
 ||tracker-prd.aldi.com.cn^
+||tsis.jpush.cn^
 ||tstatic.66mobi.com^
 ||tvapp.hpplay.cn^
 ||tvuser-ch.cedock.com^
@@ -26334,6 +26343,7 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||upc.zztfly.com^
 ||update.lejiao.tv^
 ||upgrade-update.hismarttv.com^
+||user.jpush.cn^
 ||v.110route.cn^
 ||v2-api-channel-launcher.hismarttv.com^
 ||vipauth.hpplay.cn^

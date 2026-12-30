@@ -2,8 +2,8 @@
 ! Title: 酷安广告规则
 ! Homepage: https://github.com/qq5460168/AD886
 ! by: 酷安@那个谁520
-! Last Updated: 2026-12-30 13:05:31（北京时间）
-! Total count: 17603
+! Last Updated: 2026-12-31 03:05:19（北京时间）
+! Total count: 17612
 
 ! ────────────── 来源汇总 ──────────────
 !      8097 条  补充(Who520)
@@ -11,7 +11,7 @@
 !      2173 条  本地补充(data/rules/adblock.txt)
 !      3056 条  5460
 !       412 条  茯苓
-!       245 条  秋风规则
+!       254 条  秋风规则
 !        91 条  晴雅
 !        55 条  周木木
 !       294 条  AdRules DNS Filter
@@ -16788,7 +16788,7 @@
 ! ==============================================
 ! 📋 规则来源：秋风规则
 ! 🔗 原始地址：https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! 📊 本区规则：245 条
+! 📊 本区规则：254 条
 ! ==============================================
 ||1500020991.vodplayer.wxamedia.com^
 ||1500022744.vodplayer.wxamedia.com^
@@ -16854,6 +16854,7 @@
 ||bdcdncnc.inter.71edge.com^
 ||bid.shanghailingye.cn^
 ||bj.ad.track.66mobi.com^
+||bjuser.jpush.cn^
 ||boost-cmp.hismarttv.com^
 ||brandvideo.biz.weibo.com^
 ||browsercfg-drcn.cloud.dbankcloud.cn^
@@ -16864,6 +16865,8 @@
 ||cdn-plugin-sync-upgrade-juui.hismarttv.com^
 ||cdn.chinaliftoff-creatives.io^
 ||cdn.hpplay.com.cn^
+||ce3e75d5-ipv6.jpush.cn^
+||ce3e75d5.jpush.cn^
 ||cheka.biz.weibo.com^
 ||click.chinaliftoff.io^
 ||click4.chinaliftoff.io^
@@ -16871,6 +16874,7 @@
 ||cnlogs.umengcloud.com^
 ||commercial.shouji.360.cn^
 ||config.chsmarttv.com^
+||config.jpush.cn^
 ||d.applovin.com^
 ||d.applvn.com^
 ||da.statisticslinks.com^
@@ -16996,9 +17000,13 @@
 ||shihuo-new.log.shihuocdn.cn^
 ||shihuo.log.shihuocdn.cn^
 ||sms.ads.oppomobile.com^
+||ssp-sdk-api.jiguang.cn^
+||ssp-sdk-status.jiguang.cn^
 ||ssp.cloooud.com^
 ||static.fancyapi.com^
 ||statichf.shihuocdn.cn^
+||stats-ipv6.jpush.cn^
+||stats.jpush.cn^
 ||syh.zybang.com^
 ||t.applovin.com^
 ||t.l.qq.com^
@@ -17023,6 +17031,7 @@
 ||upc.zztfly.com^
 ||update.lejiao.tv^
 ||upgrade-update.hismarttv.com^
+||user.jpush.cn^
 ||v2-api-channel-launcher.hismarttv.com^
 ||vipauth.hpplay.cn^
 ||vs.biz.weibo.com^
