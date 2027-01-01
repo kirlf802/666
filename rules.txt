@@ -1,8 +1,8 @@
 ! Title: 自用规则
 ! Homepage: https://github.com/kirlf802/666
 ! by: kirlf802
-! Last Updated: 2027-01-01 13:33:29（北京时间）
-! Total count: 31831
+! Last Updated: 2027-01-02 03:29:18（北京时间）
+! Total count: 31833
 ! ==============================================
 ! 📋 规则来源：5460
 ! 🔗 原始地址：https://raw.githubusercontent.com/kirlf802/ADRules/main/black.txt
@@ -5625,6 +5625,8 @@
 ! 📋 规则来源：大萌主
 ! 🔗 原始地址：https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
 ! ==============================================
+||xunlaot.com^
+||rqauqnr.com^
 ||pemsrv.com^
 ||dstmsz.click^
 ||usnorbert.com^
